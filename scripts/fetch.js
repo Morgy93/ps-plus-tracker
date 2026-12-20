@@ -17,7 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { discoverPosts, fetchText } from './lib/blog.js';
-import { parsePost, postType, targetMonth } from './lib/parse.js';
+import { parsePost, postTarget } from './lib/parse.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -40,11 +40,8 @@ function previousMonth(month) {
 
 /** Type and month can be read off the URL, so known months need no download. */
 function alreadyCovered(url) {
-  const m = /\/(20\d{2})\/(\d{2})\/(\d{2})\/([^/]+)/.exec(url);
-  if (!m) return false;
-  const title = m[4].replace(/-/g, ' ');
-  const type = postType(title);
-  return Boolean(type) && fs.existsSync(fileFor(type, targetMonth(title, `${m[1]}-${m[2]}-${m[3]}`)));
+  const target = postTarget(url);
+  return Boolean(target) && fs.existsSync(fileFor(target.type, target.month));
 }
 
 const urls = option('--url') ? [option('--url')] : await discoverPosts(years);

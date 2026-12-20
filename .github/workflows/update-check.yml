@@ -1,0 +1,86 @@
+name: Update check
+
+# Looks once a day for lineup posts and departure lists that are not in data/
+# yet. If something is missing, it opens an issue describing the update and
+# hands it to the Copilot coding agent, which answers with a pull request.
+#
+# Assigning Copilot needs a personal access token of a user with a Copilot
+# seat, stored as the secret COPILOT_ASSIGN_TOKEN. Without it the issue is
+# still created and can be assigned by hand.
+
+on:
+  schedule:
+    # PlayStation.Blog posts go live around 16:30 UTC.
+    - cron: '17 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: update-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Find pending updates
+        id: pending
+        run: |
+          node scripts/pending.js --json > pending.json
+          node scripts/pending.js
+          echo "title=$(jq -r '.title // empty' pending.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Skip if this update was requested recently
+        id: dedupe
+        if: steps.pending.outputs.title != ''
+        env:
+          TITLE: ${{ steps.pending.outputs.title }}
+        run: |
+          gh label create data-update --description "Data update for the tracker" --color 0A63D8 --force
+          open=$(gh issue list --label data-update --state open --json number --jq 'length')
+          # A list that is not published yet gets another try after a few days.
+          since=$(date -u -d '5 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          recent=$(gh issue list --label data-update --state all --limit 50 --json title,createdAt \
+            | jq --arg title "$TITLE" --arg since "$since" '[.[] | select(.title == $title and .createdAt > $since)] | length')
+          if [ "$open" -gt 0 ] || [ "$recent" -gt 0 ]; then
+            echo "An update issue is open or was created in the last 5 days – nothing to do."
+            echo "create=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "create=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open the update issue
+        id: issue
+        if: steps.dedupe.outputs.create == 'true'
+        env:
+          TITLE: ${{ steps.pending.outputs.title }}
+        run: |
+          jq -r '.body' pending.json > body.md
+          url=$(gh issue create --title "$TITLE" --body-file body.md --label data-update)
+          echo "Created $url"
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+
+      - name: Assign the issue to Copilot
+        if: steps.issue.outputs.url != ''
+        env:
+          ASSIGN_TOKEN: ${{ secrets.COPILOT_ASSIGN_TOKEN }}
+          ISSUE_URL: ${{ steps.issue.outputs.url }}
+        run: |
+          if [ -z "$ASSIGN_TOKEN" ]; then
+            echo "::warning::COPILOT_ASSIGN_TOKEN is not set – assign $ISSUE_URL to Copilot by hand."
+            exit 0
+          fi
+          if ! GH_TOKEN="$ASSIGN_TOKEN" gh issue edit "$ISSUE_URL" --add-assignee "@copilot"; then
+            echo "::warning::Could not assign Copilot – assign $ISSUE_URL by hand."
+          fi

@@ -64,6 +64,7 @@ often stay.
 
 ```bash
 npm run fetch    # draft files for lineup posts that are not recorded yet
+npm run pending  # what is missing from data/ right now
 npm run build    # validate data/ and write docs/data/tracker.json
 npm test         # parser, model and data checks
 npm run serve    # preview the site at http://localhost:8080
@@ -80,6 +81,25 @@ any manual corrections).
 3. `npm run build && npm test`, commit `data/` and `docs/data/tracker.json`, push.
 
 CI runs the data validation and the tests on every push.
+
+### Automated update
+
+`.github/workflows/update-check.yml` runs daily (`npm run pending`). When a
+lineup post or the due departure list is missing from `data/`, it opens an
+issue labelled `data-update` and assigns it to the GitHub Copilot coding agent,
+which follows the skill and answers with a pull request to review and merge.
+
+One-time setup:
+
+1. Enable the Copilot coding agent for the repository.
+2. Add a personal access token of a user with a Copilot seat as the secret
+   `COPILOT_ASSIGN_TOKEN` (fine-grained: read/write on Issues, Pull requests,
+   Contents and Actions for this repository). Without it the issue is created
+   unassigned and Copilot has to be assigned by hand.
+3. In the repository's Copilot coding agent settings, add the sites used for
+   departure lists to the firewall allowlist (e.g. `pushsquare.com`,
+   `playstationlifestyle.net`, `gamepro.de`). The blog itself is fetched in
+   `.github/workflows/copilot-setup-steps.yml`, outside the firewall.
 
 ## Data format
 

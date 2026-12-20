@@ -1,0 +1,27 @@
+name: Copilot setup steps
+
+# Prepares the workspace of the Copilot coding agent. These steps run before
+# the agent starts and outside its network firewall, so the lineup posts are
+# fetched here: the agent finds the drafts in data/ and the article texts in
+# .cache/posts/ without needing access to the blog itself.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/copilot-setup-steps.yml
+
+jobs:
+  # The job must have exactly this name to be picked up by Copilot.
+  copilot-setup-steps:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch drafts for new lineup posts
+        run: npm run fetch
+        continue-on-error: true

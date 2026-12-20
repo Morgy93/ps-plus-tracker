@@ -4,6 +4,7 @@
   "description": "Tracks the PlayStation Plus monthly games, the games leaving the Game Catalog and which ones are likely to leave next",
   "scripts": {
     "fetch": "node scripts/fetch.js",
+    "pending": "node scripts/pending.js",
     "build": "node scripts/build.js",
     "check": "node scripts/build.js --check",
     "test": "node --test",

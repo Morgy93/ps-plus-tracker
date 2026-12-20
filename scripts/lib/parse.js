@@ -303,6 +303,17 @@ export function targetMonth(title, publishedAt) {
   return `${year}-${String(month + 1).padStart(2, '0')}`;
 }
 
+/** Kind and month of a lineup post, read off its URL alone (null for other posts). */
+export function postTarget(url) {
+  const m = /\/(20\d{2})\/(\d{2})\/(\d{2})\/([^/]+)/.exec(url);
+  if (!m) return null;
+  const title = m[4].replace(/-/g, ' ');
+  const type = postType(title);
+  if (!type) return null;
+  const publishedAt = `${m[1]}-${m[2]}-${m[3]}`;
+  return { type, month: targetMonth(title, publishedAt), publishedAt };
+}
+
 /**
  * Turns a blog post into a draft record for data/monthly or data/catalog.
  * Returns { type, record, lastChance, text, warnings }.
