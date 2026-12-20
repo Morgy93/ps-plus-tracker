@@ -1,0 +1,90 @@
+{
+  "month": "2025-02",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for February: Star Wars Jedi: Survivor, TopSpin 2K25, Lost Records: Bloom & Rage – Tape 1 and more",
+    "url": "https://blog.playstation.com/2025/02/12/playstation-plus-game-catalog-for-february-star-wars-jedi-survivor-topspin-2k25-lost-records-bloom-rage-tape-1-and-more/",
+    "publishedAt": "2025-02-12"
+  },
+  "availableFrom": "2025-02-18",
+  "games": [
+    {
+      "title": "Star Wars Jedi: Survivor",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "TopSpin 2K25",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Lost Records: Bloom & Rage – Tape 1",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "SaGa Frontier Remastered",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Somerville",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Tin Hearts",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Mordhau",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Patapon 3",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Dropship: United Peace Force",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

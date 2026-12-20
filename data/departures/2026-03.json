@@ -1,0 +1,19 @@
+{
+  "month": "2026-03",
+  "date": "2026-03-17",
+  "sources": [
+    {
+      "title": "Games Leaving PS Plus in March 2026 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2026/02/16/games-leaving-ps-plus-extra-premium-march-2026",
+      "publishedAt": "2026-02-16"
+    }
+  ],
+  "games": [
+    { "title": "Mobile Suit Gundam Battle Operation Code Fairy", "platforms": [] },
+    { "title": "Teenage Mutant Ninja Turtles: Shredder’s Revenge", "platforms": [] },
+    { "title": "Cris Tales", "platforms": [] },
+    { "title": "Paradise Killer", "platforms": [] },
+    { "title": "Circus Electrique", "platforms": [] },
+    { "title": "Redout 2", "platforms": [] }
+  ]
+}

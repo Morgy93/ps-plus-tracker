@@ -1,0 +1,36 @@
+{
+  "month": "2024-07",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for July: Borderlands 3, NHL 24, Among Us",
+    "url": "https://blog.playstation.com/2024/06/26/playstation-plus-monthly-games-for-july-borderlands-3-nhl-24-among-us/",
+    "publishedAt": "2024-06-26"
+  },
+  "availableFrom": "2024-07-02",
+  "availableUntil": "2024-08-06",
+  "games": [
+    {
+      "title": "Borderlands 3",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "NHL 24",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Among Us",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    }
+  ]
+}

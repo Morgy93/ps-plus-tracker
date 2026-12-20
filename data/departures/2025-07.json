@@ -1,0 +1,24 @@
+{
+  "month": "2025-07",
+  "date": "2025-07-15",
+  "sources": [
+    {
+      "title": "PS Plus - Sony nimmt euch im Juli 2025 wieder mehrere Spiele weg: Das sind alle Abgänge von Extra/Premium im Überblick",
+      "url": "https://www.gamepro.de/artikel/ps-plus-abgaenge-juli-2025,3434827.html",
+      "publishedAt": "2025-06-19"
+    },
+    {
+      "title": "Games Leaving PS Plus in July 2025 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2025/06/16/games-leaving-ps-plus-extra-premium-july-2025",
+      "publishedAt": "2025-06-16"
+    }
+  ],
+  "games": [
+    { "title": "Dying Light 2", "platforms": ["PS5", "PS4"] },
+    { "title": "Remnant II", "platforms": ["PS5"] },
+    { "title": "Crisis Core – Final Fantasy VII – Reunion", "platforms": ["PS5", "PS4"] },
+    { "title": "Mount & Blade II: Bannerlord", "platforms": ["PS5", "PS4"] },
+    { "title": "Job Simulator", "platforms": ["PS VR2"] },
+    { "title": "Vampire: The Masquerade – Swansong", "platforms": ["PS5", "PS4"] }
+  ]
+}

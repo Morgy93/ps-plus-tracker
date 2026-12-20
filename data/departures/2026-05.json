@@ -1,0 +1,26 @@
+{
+  "month": "2026-05",
+  "date": "2026-05-19",
+  "sources": [
+    {
+      "title": "8 PS Plus Extra Game Removals for May 2026 Confirmed",
+      "url": "https://www.pushsquare.com/news/2026/04/8-ps-plus-extra-game-removals-for-may-2026-confirmed",
+      "publishedAt": "2026-04-21"
+    },
+    {
+      "title": "Games Leaving PS Plus in May 2026 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2026/04/20/games-leaving-ps-plus-extra-premium-may-2026",
+      "publishedAt": "2026-04-20"
+    }
+  ],
+  "games": [
+    { "title": "MotoGP 25", "platforms": ["PS5", "PS4"] },
+    { "title": "Sand Land", "platforms": ["PS5", "PS4"] },
+    { "title": "Soul Hackers 2", "platforms": ["PS5", "PS4"] },
+    { "title": "Mortal Shell", "platforms": ["PS4"] },
+    { "title": "Mortal Shell: Enhanced Edition", "platforms": ["PS5"] },
+    { "title": "Control: Ultimate Edition", "platforms": ["PS5"] },
+    { "title": "The Dark Pictures Anthology: Man of Medan", "platforms": ["PS4"] },
+    { "title": "The Dark Pictures Anthology: Little Hope", "platforms": ["PS5", "PS4"] }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "month": "2024-01",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for January: Resident Evil 2, Tiny Tina’s Wonderlands, Hardspace: Shipbreaker and more",
+    "url": "https://blog.playstation.com/2024/01/10/playstation-plus-game-catalog-for-january-resident-evil-2-tiny-tinas-wonderlands-hardspace-shipbreaker-and-more/",
+    "publishedAt": "2024-01-10"
+  },
+  "availableFrom": "2024-01-16",
+  "games": [
+    {
+      "title": "Tiny Tina’s Wonderlands",
+      "edition": "Next-Level Edition",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Resident Evil 2",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Hardspace: Shipbreaker",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "LEGO City Undercover",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Just Cause 3",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Session: Skate Sim",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Shadow Tactics: Blades of the Shogun",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Vampire: The Masquerade – Swansong",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Surviving the Aftermath",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Rally Cross",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Star Wars: Episode 1 The Phantom Menace",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Street Fighter: 30th Anniversary Collection",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Legend of Mana",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Secret of Mana",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

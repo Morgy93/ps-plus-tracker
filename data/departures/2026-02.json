@@ -1,0 +1,30 @@
+{
+  "month": "2026-02",
+  "date": "2026-02-17",
+  "sources": [
+    {
+      "title": "PS Plus Extra Games Leaving In February 2026 Include WWE 2K25, Cult Of The Lamb",
+      "url": "https://www.psu.com/news/ps-plus-extra-games-leaving-in-february-2026-include-wwe-2k25-cult-of-the-lamb/",
+      "publishedAt": "2026-01-21"
+    },
+    {
+      "title": "List of Games Leaving PS Plus in February 2026 Quietly Updated",
+      "url": "https://www.playstationlifestyle.net/2026/01/22/games-leaving-ps-plus-february-updated-missing-titles",
+      "publishedAt": "2026-01-22"
+    },
+    {
+      "title": "Games Leaving PS Plus in February 2026 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2026/01/20/games-leaving-ps-plus-extra-premium-february-2026",
+      "publishedAt": "2026-01-20"
+    }
+  ],
+  "games": [
+    { "title": "WWE 2K25", "platforms": [] },
+    { "title": "SaGa Frontier Remastered", "platforms": [] },
+    { "title": "The Ascent", "platforms": [] },
+    { "title": "Cult of the Lamb", "platforms": [] },
+    { "title": "Super Neptunia RPG", "platforms": [] },
+    { "title": "Rez Infinite", "platforms": [] },
+    { "title": "Carto", "platforms": [] }
+  ]
+}

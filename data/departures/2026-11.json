@@ -1,0 +1,34 @@
+{
+  "month": "2026-11",
+  "date": "2026-11-17",
+  "sources": [
+    {
+      "title": "11 PS Plus Extra Game Removals for November 2026 Confirmed",
+      "url": "https://www.pushsquare.com/news/2026/10/11-ps-plus-extra-game-removals-for-november-2026-confirmed",
+      "publishedAt": "2026-10-20"
+    },
+    {
+      "title": "Games Leaving PlayStation Plus in November 2026 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2026/10/19/games-leaving-ps-plus-extra-premium-november-2026",
+      "publishedAt": "2026-10-19"
+    },
+    {
+      "title": "PS Plus Extra Games Leaving In November 2026 Include Grand Theft Auto V, Red Dead Redemption 2",
+      "url": "https://www.psu.com/news/ps-plus-extra-games-leaving-in-november-2026-include-grand-theft-auto-v-red-dead-redemption-2/",
+      "publishedAt": "2026-10-20"
+    }
+  ],
+  "games": [
+    { "title": "Red Dead Redemption 2", "platforms": ["PS4"] },
+    { "title": "Football Manager 26 Console", "platforms": ["PS5"] },
+    { "title": "Grand Theft Auto V", "platforms": ["PS5", "PS4"] },
+    { "title": "The Talos Principle 2", "platforms": ["PS5"] },
+    { "title": "Cricket 24", "platforms": ["PS5", "PS4"] },
+    { "title": "Monster Boy and the Cursed Kingdom", "platforms": ["PS5", "PS4"] },
+    { "title": "Hotshot Racing", "platforms": ["PS4"] },
+    { "title": "Rock of Ages 3: Make & Break", "platforms": ["PS4"] },
+    { "title": "Earth Defense Force 4.1: The Shadow of New Despair", "platforms": ["PS4"] },
+    { "title": "Rapala Fishing: Pro Series", "platforms": ["PS4"] },
+    { "title": "Yet Another Zombie Defense HD", "platforms": ["PS4"] }
+  ]
+}

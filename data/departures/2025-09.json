@@ -1,0 +1,31 @@
+{
+  "month": "2025-09",
+  "date": "2025-09-16",
+  "sources": [
+    {
+      "title": "PS Plus nimmt euch im September 2025 wieder 7 Spiele weg - darunter ein Zelda-Like, das ihr schleunigst zocken solltet",
+      "url": "https://www.gamepro.de/artikel/ps-plus-september-2025-abgaenge,3438020.html",
+      "publishedAt": "2025-08-20"
+    },
+    {
+      "title": "PS Plus Catalog Games Leaving In September 2025 Confirmed By Sony",
+      "url": "https://www.psu.com/news/ps-plus-catalog-games-leaving-in-september-2025-confirmed-by-sony/",
+      "publishedAt": "2025-08-19"
+    },
+    {
+      "title": "Games Leaving PS Plus in September 2025 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2025/08/18/games-leaving-ps-plus-extra-premium-september-2025",
+      "publishedAt": "2025-08-18"
+    }
+  ],
+  "games": [
+    { "title": "The Plucky Squire", "platforms": [] },
+    { "title": "Night in the Woods", "platforms": [] },
+    { "title": "UFC 5", "platforms": [] },
+    { "title": "Road 96", "platforms": [] },
+    { "title": "Pistol Whip", "platforms": [] },
+    { "title": "Odin Sphere Leifthrasir", "platforms": [] },
+    { "title": "F.I.S.T.: Forged In Shadow Torch", "platforms": [] },
+    { "title": "Dragon’s Crown Pro", "platforms": [] }
+  ]
+}

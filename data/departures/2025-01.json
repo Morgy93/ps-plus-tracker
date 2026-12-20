@@ -1,0 +1,34 @@
+{
+  "month": "2025-01",
+  "date": "2025-01-21",
+  "sources": [
+    {
+      "title": "PSA: PS Plus Losing 11 Games Soon, Last Chance to Play",
+      "url": "https://www.playstationlifestyle.net/2025/01/18/ps-plus-games-leaving-soon-january-2025",
+      "publishedAt": "2025-01-18"
+    },
+    {
+      "title": "PS Plus: Euch werden im Januar wieder Spiele weggenommen - Von diesen 11 Games müsst ihr euch verabschieden",
+      "url": "https://www.gamepro.de/artikel/ps-plus-abgaenge-januar-2025,3425047.html",
+      "publishedAt": "2024-12-24"
+    },
+    {
+      "title": "Games Leaving PS Plus in January 2025 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2024/12/16/games-leaving-ps-plus-january-2025-preliminary-list",
+      "publishedAt": "2024-12-16"
+    }
+  ],
+  "games": [
+    { "title": "Resident Evil 2", "platforms": ["PS5", "PS4"] },
+    { "title": "Life is Strange", "platforms": ["PS4"] },
+    { "title": "Life is Strange: Before the Storm", "platforms": ["PS4"] },
+    { "title": "Just Cause 3", "platforms": ["PS4"] },
+    { "title": "Just Cause 4", "platforms": ["PS4"] },
+    { "title": "Street Fighter: 30th Anniversary Collection", "platforms": ["PS4"] },
+    { "title": "Legend of Mana", "platforms": ["PS4"] },
+    { "title": "Secret of Mana", "platforms": ["PS4"] },
+    { "title": "Dragon Ball FighterZ", "platforms": ["PS5", "PS4"] },
+    { "title": "Hardspace: Shipbreaker", "platforms": ["PS5"] },
+    { "title": "Pure Hold’em World Poker Championship", "platforms": ["PS4"] }
+  ]
+}

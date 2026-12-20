@@ -1,0 +1,26 @@
+{
+  "month": "2026-10",
+  "date": "2026-10-20",
+  "sources": [
+    {
+      "title": "7 PS Plus Extra Game Removals for October 2026 Confirmed",
+      "url": "https://www.pushsquare.com/news/2026/09/7-ps-plus-extra-game-removals-for-october-2026-confirmed",
+      "publishedAt": "2026-09-15"
+    },
+    {
+      "title": "Games Leaving PlayStation Plus in October 2026 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2026/09/15/games-leaving-ps-plus-extra-premium-october-2026",
+      "publishedAt": "2026-09-15"
+    }
+  ],
+  "games": [
+    { "title": "Silent Hill 2", "platforms": ["PS5"] },
+    { "title": "Yakuza: Like a Dragon", "platforms": ["PS5", "PS4"] },
+    { "title": "Jurassic World Evolution 2", "platforms": ["PS5", "PS4"] },
+    { "title": "Death Squared", "platforms": ["PS4"] },
+    { "title": "Rogue Lords", "platforms": ["PS4"] },
+    { "title": "Gloomhaven Mercenaries Edition", "platforms": ["PS5", "PS4"] },
+    { "title": "Harvest Moon: Light of Hope Special Edition", "platforms": ["PS4"] },
+    { "title": "Lake", "platforms": ["PS5", "PS4"] }
+  ]
+}

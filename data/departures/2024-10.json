@@ -1,0 +1,36 @@
+{
+  "month": "2024-10",
+  "date": "2024-10-15",
+  "sources": [
+    {
+      "title": "Games Leaving PS Plus in October 2024 Also Include 2022 Shooter",
+      "url": "https://www.playstationlifestyle.net/2024/10/08/games-leaving-ps-plus-extra-premium-october-2024-update",
+      "publishedAt": "2024-10-08"
+    },
+    {
+      "title": "PS Plus - Euch werden im Oktober 2024 erneut Spiele weggenommen: Das sind alle 10 Abgänge",
+      "url": "https://www.gamepro.de/artikel/ps-plus-oktober-2024-extra-abgaenge,3419662.html",
+      "publishedAt": "2024-09-18"
+    },
+    {
+      "title": "Games Leaving PS Plus Extra, Premium in October 2024 Include First-Party Title",
+      "url": "https://www.playstationlifestyle.net/2024/09/17/games-leaving-ps-plus-extra-premium-october-2024-list",
+      "publishedAt": "2024-09-17"
+    }
+  ],
+  "games": [
+    { "title": "LittleBigPlanet 3", "platforms": [] },
+    { "title": "Gotham Knights", "platforms": [] },
+    { "title": "The Evil Within", "platforms": [] },
+    { "title": "Ultra Street Fighter IV", "platforms": [] },
+    { "title": "Toukiden: Kiwami", "platforms": [] },
+    { "title": "R-Type Dimensions EX", "platforms": [] },
+    { "title": "Dragon Quest XI S: Echoes of an Elusive Age – Definitive Edition", "platforms": [] },
+    { "title": "Dragon Quest Builders", "platforms": [] },
+    { "title": "Dragon Quest Builders 2", "platforms": [] },
+    { "title": "Dragon Quest Heroes", "platforms": [] },
+    { "title": "Dragon Quest Heroes II", "platforms": [] },
+    { "title": "Dragon Quest Heroes II Explorer's Edition", "platforms": [] },
+    { "title": "Gungrave G.O.R.E", "platforms": [] }
+  ]
+}

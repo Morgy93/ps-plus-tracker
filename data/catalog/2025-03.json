@@ -1,0 +1,116 @@
+{
+  "month": "2025-03",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for March: UFC 5, Prince of Persia: The Lost Crown, Captain Tsubasa: Rise of New Champions and more",
+    "url": "https://blog.playstation.com/2025/03/12/playstation-plus-game-catalog-for-march-ufc-5-prince-of-persia-the-lost-crown-captain-tsubasa-rise-of-new-champions-and-more/",
+    "publishedAt": "2025-03-12"
+  },
+  "availableFrom": "2025-03-18",
+  "games": [
+    {
+      "title": "UFC 5",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Prince of Persia: The Lost Crown",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Captain Tsubasa: Rise of New Champions",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Mobile Suit Gundam Battle Operation Code Fairy",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Arcade Paradise",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Bang-On Balls: Chronicles",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "You Suck at Parking",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Syberia – The World Before",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Arcade Paradise VR",
+      "edition": null,
+      "platforms": [
+        "PS VR2"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Armored Core",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Armored Core: Project Phantasma",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Armored Core: Master of Arena",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

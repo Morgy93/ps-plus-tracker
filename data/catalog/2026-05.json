@@ -1,0 +1,78 @@
+{
+  "month": "2026-05",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for May: Star Wars Outlaws, Red Dead Redemption 2, Bramble: The Mountain King, The Thaumaturge and more",
+    "url": "https://blog.playstation.com/2026/05/13/playstation-plus-game-catalog-for-may-star-wars-outlaws-red-dead-redemption-2-bramble-the-mountain-king-the-thaumaturge-and-more/",
+    "publishedAt": "2026-05-13"
+  },
+  "availableFrom": "2026-05-19",
+  "games": [
+    {
+      "title": "Star Wars Outlaws",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Bramble: The Mountain King",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "The Thaumaturge",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Flintlock: The Siege of Dawn",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Broken Sword – Shadows of the Templar: Reforged",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Enotria: The Last Song Standard Edition",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Time Crisis",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

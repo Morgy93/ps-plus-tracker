@@ -1,0 +1,35 @@
+{
+  "month": "2025-11",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for November: Stray, EA Sports WRC 24, Totally Accurate Battle Simulator",
+    "url": "https://blog.playstation.com/2025/10/29/playstation-plus-monthly-games-for-november-stray-ea-sports-wrc-24-totally-accurate-battle-simulator/",
+    "publishedAt": "2025-10-29"
+  },
+  "availableFrom": "2025-11-04",
+  "availableUntil": "2025-12-01",
+  "games": [
+    {
+      "title": "Stray",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "EA Sports WRC 24",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Totally Accurate Battle Simulator",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    }
+  ]
+}

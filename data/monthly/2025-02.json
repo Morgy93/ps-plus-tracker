@@ -1,0 +1,35 @@
+{
+  "month": "2025-02",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for February: Payday 3, High on Life, Pac-Man World Re-Pac",
+    "url": "https://blog.playstation.com/2025/01/29/playstation-plus-monthly-games-for-february-payday-3-high-on-life-pac-man-world-re-pac/",
+    "publishedAt": "2025-01-29"
+  },
+  "availableFrom": "2025-02-04",
+  "availableUntil": "2025-03-03",
+  "games": [
+    {
+      "title": "Payday 3",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "High on Life",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Pac-Man World Re-Pac",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "month": "2025-06",
+  "date": "2025-06-17",
+  "sources": [
+    {
+      "title": "PS Plus nimmt euch im Juni 2025 wieder mehrere Spiele weg - Darunter ein Horror-Hit, den ihr unbedingt noch spielen müsst",
+      "url": "https://www.gamepro.de/artikel/ps-plus-juni-2025-alle-abgaenge,3433403.html",
+      "publishedAt": "2025-05-23"
+    },
+    {
+      "title": "PS Plus Extra & PS Plus Premium Games Leaving In June 2025 Confirmed By Sony",
+      "url": "https://www.psu.com/news/ps-plus-extra-ps-plus-premium-games-leaving-in-june-2025-confirmed-by-sony/",
+      "publishedAt": "2025-05-20"
+    },
+    {
+      "title": "Games Leaving PS Plus in June 2025 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2025/05/19/games-leaving-ps-plus-extra-premium-june-2025",
+      "publishedAt": "2025-05-19"
+    }
+  ],
+  "games": [
+    { "title": "Monster Hunter Rise", "platforms": [] },
+    { "title": "Rogue Legacy 2", "platforms": [] },
+    { "title": "Inscryption", "platforms": [] },
+    { "title": "After Us", "platforms": [] },
+    { "title": "Kayak VR: Mirage", "platforms": [] },
+    { "title": "AVICII Invector", "platforms": [] }
+  ]
+}

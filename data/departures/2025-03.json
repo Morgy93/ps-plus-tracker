@@ -1,0 +1,28 @@
+{
+  "month": "2025-03",
+  "date": "2025-03-18",
+  "sources": [
+    {
+      "title": "PS Plus: Euch werden im März 2025 wieder Spiele weggenommen - Von diesen 10 Games müsst ihr euch verabschieden",
+      "url": "https://www.gamepro.de/artikel/ps-plus-abgaenge-maerz-2025,3428061.html",
+      "publishedAt": "2025-02-20"
+    },
+    {
+      "title": "Games Leaving PS Plus in March 2025 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2025/02/17/games-leaving-ps-plus-extra-premium-march-2025",
+      "publishedAt": "2025-02-17"
+    }
+  ],
+  "games": [
+    { "title": "Resident Evil 3", "platforms": [] },
+    { "title": "Mortal Kombat 11", "platforms": [] },
+    { "title": "Life is Strange 2", "platforms": [] },
+    { "title": "Life is Strange: True Colors", "platforms": [] },
+    { "title": "Dragon Ball Z: Kakarot", "platforms": [] },
+    { "title": "Street Fighter V", "platforms": [] },
+    { "title": "Phoenix Wright: Ace Attorney Trilogy", "platforms": [] },
+    { "title": "Final Fantasy Type-0 HD", "platforms": [] },
+    { "title": "JoJo's Bizarre Adventure: All-Star Battle R", "platforms": [] },
+    { "title": "Monster Energy Supercross – The Official Videogame 6", "platforms": [] }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "month": "2025-06",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for June: FBC: Firebreak, Battlefield 2042, Five Nights at Freddy’s: Help Wanted 2 and more",
+    "url": "https://blog.playstation.com/2025/06/11/playstation-plus-game-catalog-for-june-fbc-firebreak-battlefield-2042-five-nights-at-freddys-help-wanted-2-and-more/",
+    "publishedAt": "2025-06-11"
+  },
+  "availableFrom": "2025-06-17",
+  "games": [
+    {
+      "title": "FBC: Firebreak",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Battlefield 2042",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Five Nights at Freddy’s: Help Wanted 2",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "theHunter: Call of the Wild",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "We Love Katamari Reroll + Royal Reverie",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Eiyuden Chronicles: Hundred Heroes",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Train Sim World 5",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Endless Dungeon Definitive Edition",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Deus Ex: The Conspiracy",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

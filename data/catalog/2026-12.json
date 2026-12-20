@@ -1,0 +1,91 @@
+{
+  "month": "2026-12",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
+    "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+    "publishedAt": "2026-12-09"
+  },
+  "availableFrom": "2026-12-15",
+  "games": [
+    {
+      "title": "Astro Bot",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Mass Effect Legendary Edition",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Dynasty Warriors: Origins",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "LEGO Party!",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-12-22"
+    },
+    {
+      "title": "Marvel Cosmic Invasion",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-12-22"
+    },
+    {
+      "title": "The Alters",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-12-09"
+    },
+    {
+      "title": "Tales of the Shire: A The Lord of The Rings Game",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-12-22"
+    },
+    {
+      "title": "Ratchet & Clank",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Tetris Forever",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

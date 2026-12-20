@@ -1,0 +1,34 @@
+{
+  "month": "2026-08",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for August – Dying Light 2 Stay Human: Reloaded Edition, Big Walk, Signalis",
+    "url": "https://blog.playstation.com/2026/07/28/playstation-plus-monthly-games-for-august-dying-light-2-stay-human-reloaded-edition-big-walk-signalis/",
+    "publishedAt": "2026-07-28"
+  },
+  "availableFrom": "2026-08-04",
+  "availableUntil": "2026-08-31",
+  "games": [
+    {
+      "title": "Dying Light 2 Stay Human: Reloaded Edition",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Big Walk",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Signalis",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "month": "2025-05",
+  "date": "2025-05-20",
+  "sources": [
+    {
+      "title": "PS Plus nimmt euch im Mai 2025 mehr als 20 Spiele weg - Das sind alle Abgänge des Abos im Überblick",
+      "url": "https://www.gamepro.de/artikel/ps-plus-extra-premium-abgaenge-mai-2025,3431860.html",
+      "publishedAt": "2025-04-24"
+    },
+    {
+      "title": "PS Plus Extra & PS Plus Premium Games Leaving In May 2025 Have Been Confirmed, Includes PS3 Classics",
+      "url": "https://www.psu.com/news/ps-plus-extra-ps-plus-premium-games-leaving-in-may-2025-have-been-confirmed-includes-ps3-classics/",
+      "publishedAt": "2025-04-24"
+    },
+    {
+      "title": "Games Leaving PS Plus in May 2025 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2025/04/23/games-leaving-ps-plus-extra-premium-may-2025",
+      "publishedAt": "2025-04-23"
+    }
+  ],
+  "games": [
+    { "title": "Grand Theft Auto V", "platforms": [] },
+    { "title": "Resistance: Fall of Man", "platforms": [] },
+    { "title": "Resistance 2", "platforms": [] },
+    { "title": "inFAMOUS Second Son", "platforms": [] },
+    { "title": "Batman: Arkham Knight", "platforms": [] },
+    { "title": "MotoGP 24", "platforms": [] },
+    { "title": "The Sims 4 Island Living (Add-on only)", "platforms": [] },
+    { "title": "Synth Riders", "platforms": [] },
+    { "title": "Ghostbusters: Rise of the Ghost Lord", "platforms": [] },
+    { "title": "Before Your Eyes", "platforms": [] },
+    { "title": "The Walking Dead: Saints & Sinners", "platforms": [] },
+    { "title": "The Walking Dead: Saints & Sinners – Chapter 2: Retribution – Payback Edition", "platforms": [] },
+    { "title": "LEGO Marvel Super Heroes 2", "platforms": [] },
+    { "title": "Stranded: Alien Dawn", "platforms": [] },
+    { "title": "Ghostrunner", "platforms": [] },
+    { "title": "The LEGO Movie 2 Videogame", "platforms": [] },
+    { "title": "Payday 2: Crimewave Edition", "platforms": [] },
+    { "title": "Bloodstained: Ritual of the Night", "platforms": [] },
+    { "title": "Journey to the Savage Planet: Employee of the Month", "platforms": [] },
+    { "title": "Portal Knights", "platforms": [] },
+    { "title": "Enter the Gungeon", "platforms": [] },
+    { "title": "Walkabout Mini Golf", "platforms": [] }
+  ]
+}

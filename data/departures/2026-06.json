@@ -1,0 +1,23 @@
+{
+  "month": "2026-06",
+  "date": "2026-06-16",
+  "sources": [
+    {
+      "title": "5 PS Plus Extra Game Removals for June 2026 Confirmed",
+      "url": "https://www.pushsquare.com/news/2026/05/5-ps-plus-extra-game-removals-for-june-2026-confirmed",
+      "publishedAt": "2026-05-19"
+    },
+    {
+      "title": "Games Leaving PS Plus in June 2026 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2026/05/18/games-leaving-ps-plus-extra-premium-june-2026",
+      "publishedAt": "2026-05-18"
+    }
+  ],
+  "games": [
+    { "title": "We Love Katamari Reroll + Royal Reverie", "platforms": ["PS5", "PS4"] },
+    { "title": "LEGO The Incredibles", "platforms": ["PS4"] },
+    { "title": "Lawn Mowing Simulator", "platforms": ["PS5", "PS4"] },
+    { "title": "Scott Pilgrim vs. The World: The Game – Complete Edition", "platforms": ["PS4"] },
+    { "title": "Red Dead Redemption", "platforms": ["PS5", "PS4"] }
+  ]
+}

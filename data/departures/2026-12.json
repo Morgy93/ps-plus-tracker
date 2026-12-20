@@ -1,0 +1,16 @@
+{
+  "month": "2026-12",
+  "date": "2026-12-15",
+  "sources": [
+    {
+      "title": "3 PS Plus Extra Game Removals for December 2026 Confirmed",
+      "url": "https://www.pushsquare.com/news/2026/11/3-ps-plus-extra-game-removals-for-december-2026-confirmed",
+      "publishedAt": "2026-11-17"
+    }
+  ],
+  "games": [
+    { "title": "Granblue Fantasy: Relink", "platforms": ["PS5", "PS4"] },
+    { "title": "Somerville", "platforms": ["PS5", "PS4"] },
+    { "title": "Fade to Silence", "platforms": ["PS4"] }
+  ]
+}

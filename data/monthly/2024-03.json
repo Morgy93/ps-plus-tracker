@@ -1,0 +1,44 @@
+{
+  "month": "2024-03",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for March: EA Sports F1 23, Sifu, Hello Neighbor 2, Destiny 2: Witch Queen",
+    "url": "https://blog.playstation.com/2024/02/28/playstation-plus-monthly-games-for-march-ea-sports-f1-23-sifu-hello-neighbor-2-destiny-2-witch-queen/",
+    "publishedAt": "2024-02-28"
+  },
+  "availableFrom": "2024-03-05",
+  "availableUntil": "2024-04-01",
+  "games": [
+    {
+      "title": "EA Sports F1 23",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Sifu",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Hello Neighbor 2",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Destiny 2: Witch Queen",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    }
+  ]
+}

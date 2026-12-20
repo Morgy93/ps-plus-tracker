@@ -1,0 +1,114 @@
+{
+  "month": "2024-03",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for March: NBA 2K24, Marvel’s Midnight Suns, Resident Evil 3, Mystic Pillars: Remastered and more",
+    "url": "https://blog.playstation.com/2024/03/13/playstation-plus-game-catalog-for-march-nba-2k24-marvels-midnight-suns-resident-evil-3-mystic-pillars-remastered-and-more/",
+    "publishedAt": "2024-03-13"
+  },
+  "availableFrom": "2024-03-19",
+  "games": [
+    {
+      "title": "NBA 2K24 Kobe Bryant Edition",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Marvel’s Midnight Suns",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Resident Evil 3",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "LEGO DC Supervillains",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Mystic Pillars: Remastered",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Blood Bowl 3",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Super Neptunia RPG",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Dragon Ball Z: Kakarot",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Jak and Daxter The Lost Frontier",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Cool Boarders",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Gods Eater Burst",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Phoenix Wright: Ace Attorney Trilogy",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

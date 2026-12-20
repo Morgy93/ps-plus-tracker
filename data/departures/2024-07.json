@@ -1,0 +1,24 @@
+{
+  "month": "2024-07",
+  "date": "2024-07-16",
+  "sources": [
+    {
+      "title": "List of Games Leaving PS Plus Extra, Premium in July 2024",
+      "url": "https://www.playstationlifestyle.net/2024/06/18/ps-plus-extra-premium-games-leaving-july-2024",
+      "publishedAt": "2024-06-18"
+    },
+    {
+      "title": "PS Plus Extra & PS Plus Premium Games Leaving In July 2024 Confirmed By Sony",
+      "url": "https://www.psu.com/news/ps-plus-extra-ps-plus-premium-games-leaving-in-july-2024-confirmed-by-sony/",
+      "publishedAt": "2024-06-18"
+    }
+  ],
+  "games": [
+    { "title": "Dysmantle", "platforms": ["PS5", "PS4"] },
+    { "title": "Fast & Furious: Spy Racers Rise of SH1FT3R", "platforms": ["PS5", "PS4"] },
+    { "title": "Kingdom Two Crowns", "platforms": ["PS4"] },
+    { "title": "My Little Pony: A Maretime Bay Adventure", "platforms": ["PS5", "PS4"] },
+    { "title": "Saints Row IV: Re-Elected", "platforms": ["PS4"] },
+    { "title": "Tiny Tina’s Wonderlands", "platforms": ["PS5", "PS4"] }
+  ]
+}

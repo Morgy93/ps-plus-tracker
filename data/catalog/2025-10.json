@@ -1,0 +1,79 @@
+{
+  "month": "2025-10",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for October: Silent Hill 2, Until Dawn, V Rising, Yakuza: Like a Dragon and more",
+    "url": "https://blog.playstation.com/2025/10/15/playstation-plus-game-catalog-for-october-silent-hill-2-until-dawn-v-rising-yakuza-like-a-dragon-and-more/",
+    "publishedAt": "2025-10-15"
+  },
+  "availableFrom": "2025-10-21",
+  "games": [
+    {
+      "title": "Silent Hill 2",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Until Dawn",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "V Rising",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Yakuza: Like a Dragon",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Poppy Playtime: Chapter 1",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "As Dusk Falls",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Wizard with a Gun",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Tekken 3",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "month": "2025-04",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for April: Hogwarts Legacy, Blue Prince, the second episode of Lost Records: Bloom & Rage and more",
+    "url": "https://blog.playstation.com/2025/04/09/playstation-plus-game-catalog-for-april-hogwarts-legacy-blue-prince-the-second-episode-of-lost-records-bloom-rage-and-more/",
+    "publishedAt": "2025-04-09"
+  },
+  "availableFrom": "2025-04-15",
+  "games": [
+    {
+      "title": "Hogwarts Legacy",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Blue Prince",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2025-04-10"
+    },
+    {
+      "title": "Lost Records: Bloom & Rage – Tape 2",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "EA Sports PGA Tour",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2025-04-10"
+    },
+    {
+      "title": "Battlefield 1",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "PlateUp!",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Alone in the Dark 2",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "War of the Monsters",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

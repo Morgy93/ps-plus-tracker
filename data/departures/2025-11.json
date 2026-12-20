@@ -1,0 +1,30 @@
+{
+  "month": "2025-11",
+  "date": "2025-11-18",
+  "sources": [
+    {
+      "title": "These 7+ Games Will Be Axed from PS Plus Extra in November 2025",
+      "url": "https://www.pushsquare.com/news/2025/10/these-7plus-games-will-be-axed-from-ps-plus-extra-in-november-2025",
+      "publishedAt": "2025-10-21"
+    },
+    {
+      "title": "Games Leaving PS Plus in November 2025 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2025/10/20/games-leaving-ps-plus-extra-premium-november-2025",
+      "publishedAt": "2025-10-20"
+    },
+    {
+      "title": "PS Plus nimmt euch im November 2025 wieder sechs Spiele weg: Das sind die bislang bekannten Abgänge bei Extra",
+      "url": "https://www.gamepro.de/artikel/ps-plus-abgaenge-november-2025,3441500.html",
+      "publishedAt": "2025-10-22"
+    }
+  ],
+  "games": [
+    { "title": "Alternate Jake Hunter: Daedalus The Awakening of Golden Jazz", "platforms": ["PS4"] },
+    { "title": "Battlefield V", "platforms": ["PS4"] },
+    { "title": "Digimon Survive", "platforms": ["PS4"] },
+    { "title": "Football Manager 2024", "platforms": ["PS5"] },
+    { "title": "Like a Dragon: Ishin!", "platforms": ["PS5", "PS4"] },
+    { "title": "Synapse", "platforms": ["PS VR2"] },
+    { "title": "Travis Strikes Again: No More Heroes Complete Edition", "platforms": ["PS4"] }
+  ]
+}

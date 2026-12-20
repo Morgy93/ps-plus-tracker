@@ -1,0 +1,87 @@
+{
+  "month": "2026-03",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for March: Warhammer 40,000: Space Marine 2, EA Sports Madden NFL 26, Persona 5 Royal, Blasphemous 2 and more",
+    "url": "https://blog.playstation.com/2026/03/11/playstation-plus-game-catalog-for-march-warhammer-40000-space-marine-2-ea-sports-madden-nfl-26-persona-5-royal-blasphemous-2-and-more/",
+    "publishedAt": "2026-03-11"
+  },
+  "availableFrom": "2026-03-17",
+  "games": [
+    {
+      "title": "Warhammer 40,000: Space Marine 2",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "EA Sports Madden NFL 26",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Persona 5 Royal",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Persona 5 Royal",
+      "edition": "Ultimate Edition",
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Blasphemous 2",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Metal Eden",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Lord of the Rings: Return to Moria",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Astroneer",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Tekken Dark Resurrection",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

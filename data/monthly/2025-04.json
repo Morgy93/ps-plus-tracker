@@ -1,0 +1,34 @@
+{
+  "month": "2025-04",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for April: RoboCop: Rogue City, The Texas Chain Saw Massacre, Digimon Story: Cyber Sleuth – Hacker’s Memory",
+    "url": "https://blog.playstation.com/2025/03/26/playstation-plus-monthly-games-for-april-robocop-rogue-city-the-texas-chain-saw-massacre-digimon-story-cyber-sleuth-hackers-memory/",
+    "publishedAt": "2025-03-26"
+  },
+  "availableFrom": "2025-04-01",
+  "availableUntil": "2025-05-05",
+  "games": [
+    {
+      "title": "RoboCop: Rogue City",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "The Texas Chain Saw Massacre",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Digimon Story: Cyber Sleuth – Hacker’s Memory",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ]
+    }
+  ]
+}

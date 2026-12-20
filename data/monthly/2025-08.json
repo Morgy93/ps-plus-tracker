@@ -1,0 +1,34 @@
+{
+  "month": "2025-08",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for August: Lies of P, Day Z, My Hero One’s Justice 2",
+    "url": "https://blog.playstation.com/2025/07/29/playstation-plus-monthly-games-for-august-lies-of-p-day-z-my-hero-ones-justice-2/",
+    "publishedAt": "2025-07-29"
+  },
+  "availableFrom": "2025-08-05",
+  "availableUntil": "2025-09-01",
+  "games": [
+    {
+      "title": "Lies of P",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Day Z",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ]
+    },
+    {
+      "title": "My Hero One’s Justice 2",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ]
+    }
+  ]
+}

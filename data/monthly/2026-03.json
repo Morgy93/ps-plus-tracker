@@ -1,0 +1,42 @@
+{
+  "month": "2026-03",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for March: PGA Tour 2K25, Monster Hunter Rise, Slime Rancher 2, The Elder Scrolls Online Collection: Gold Road",
+    "url": "https://blog.playstation.com/2026/02/25/playstation-plus-monthly-games-for-march-pga-tour-2k25-monster-hunter-rise-slime-rancher-2-the-elder-scrolls-online-collection-gold-road/",
+    "publishedAt": "2026-02-25"
+  },
+  "availableFrom": "2026-03-03",
+  "availableUntil": "2026-04-06",
+  "games": [
+    {
+      "title": "PGA Tour 2K25",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Monster Hunter Rise",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Slime Rancher 2",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "The Elder Scrolls Online Collection: Gold Road",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    }
+  ]
+}

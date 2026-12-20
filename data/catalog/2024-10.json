@@ -1,0 +1,132 @@
+{
+  "month": "2024-10",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for October: Dead Island 2, Two Point Campus, Gris, Return to Monkey Island and more",
+    "url": "https://blog.playstation.com/2024/10/09/playstation-plus-game-catalog-for-october-dead-island-2-two-point-campus-gris-return-to-monkey-island-and-more/",
+    "publishedAt": "2024-10-09"
+  },
+  "availableFrom": "2024-10-15",
+  "games": [
+    {
+      "title": "Dead Island 2",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Two Point Campus",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "The Dark Pictures Anthology: The Devil in Me",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Gris",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Return to Monkey Island",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Ghostbusters: Spirits Unleashed",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Firefighting Simulator The Squad",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Overpass 2",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Tour de France 2023",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Tom Clancy’s Ghost Recon: Wildlands",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "The Last Clockwinder",
+      "edition": null,
+      "platforms": [
+        "PS VR2"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Dino Crisis",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Siren",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "R-Type Dimensions EX",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "month": "2024-08",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for August: LEGO Star Wars The Skywalker Saga, FNAF Security Breach, Ender Lilies: Quietus of the Knights",
+    "url": "https://blog.playstation.com/2024/07/31/playstation-plus-monthly-games-for-august-lego-star-wars-the-skywalker-saga-fnaf-security-breach-ender-lilies-quietus-of-the-knights/",
+    "publishedAt": "2024-07-31"
+  },
+  "availableFrom": "2024-08-06",
+  "availableUntil": "2024-09-02",
+  "games": [
+    {
+      "title": "LEGO Star Wars The Skywalker Saga",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Five Nights at Freddy’s Security Breach",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Ender Lilies: Quietus of the Knights",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ]
+    }
+  ]
+}

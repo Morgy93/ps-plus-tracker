@@ -1,0 +1,98 @@
+{
+  "month": "2025-11",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for November: Grand Theft Auto V, Red Dead Redemption, Pacific Drive, Still Wakes the Deep and more",
+    "url": "https://blog.playstation.com/2025/11/12/playstation-plus-game-catalog-for-november-grand-theft-auto-v-red-dead-redemption-pacific-drive-still-wakes-the-deep-and-more/",
+    "publishedAt": "2025-11-12"
+  },
+  "availableFrom": "2025-11-18",
+  "games": [
+    {
+      "title": "Red Dead Redemption",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Grand Theft Auto V",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Pacific Drive",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Still Wakes the Deep",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Insurgency: Sandstorm",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Thank Goodness You’re Here!",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "The Talos Principle 2",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Monster Jam Showdown",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "MotoGP 25",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Tomb Raider: Anniversary",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

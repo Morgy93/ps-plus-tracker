@@ -1,0 +1,36 @@
+{
+  "month": "2026-07",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for July – Call of Duty: Modern Warfare III, For the King II, CrossCode",
+    "url": "https://blog.playstation.com/2026/07/01/playstation-plus-monthly-games-for-july-call-of-duty-modern-warfare-iii-for-the-king-ii-crosscode/",
+    "publishedAt": "2026-07-01"
+  },
+  "availableFrom": "2026-07-07",
+  "availableUntil": "2026-08-03",
+  "games": [
+    {
+      "title": "Call of Duty: Modern Warfare III",
+      "edition": "Cross-Gen Bundle",
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "For the King II",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "CrossCode",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    }
+  ]
+}

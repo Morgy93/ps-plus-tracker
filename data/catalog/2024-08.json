@@ -1,0 +1,137 @@
+{
+  "month": "2024-08",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for August: The Witcher 3: Wild Hunt, Wild Hearts, Cult of the Lamb and more",
+    "url": "https://blog.playstation.com/2024/08/14/playstation-plus-game-catalog-for-august-the-witcher-3-wild-hunt-wild-hearts-cult-of-the-lamb-and-more/",
+    "publishedAt": "2024-08-14"
+  },
+  "availableFrom": "2024-08-20",
+  "games": [
+    {
+      "title": "The Witcher 3: Wild Hunt",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Wild Hearts Standard Edition",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Cult of the Lamb",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Ride 5",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Watch Dogs 2",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Sword Art Online: Last Recollection",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Naruto to Boruto: Shinobi Striker",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Sword Art Online: Alicization Lycoris",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Sword Art Online: Fatal Bullet",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Sword Art Online: Hollow Realization",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Vacation Simulator",
+      "edition": null,
+      "platforms": [
+        "PS VR2"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "TimeSplitters",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "TimeSplitters 2",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "TimeSplitters: Future Perfect",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Sword Art Online: Lost Song",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

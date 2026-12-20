@@ -1,0 +1,84 @@
+{
+  "month": "2026-06",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for June: Final Fantasy XVI, Sonic X Shadow Generations, Kingdom Come: Deliverance, and more",
+    "url": "https://blog.playstation.com/2026/06/10/playstation-plus-game-catalog-for-june-final-fantasy-xvi-sonic-x-shadow-generations-kingdom-come-deliverance-and-more/",
+    "publishedAt": "2026-06-10"
+  },
+  "availableFrom": "2026-06-16",
+  "games": [
+    {
+      "title": "Final Fantasy XVI",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Sonic X Shadow Generations",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-06-10"
+    },
+    {
+      "title": "Kingdom Come: Deliverance",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-06-23"
+    },
+    {
+      "title": "Life is Strange: Double Exposure",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-06-23"
+    },
+    {
+      "title": "Farming Simulator 25",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-06-30"
+    },
+    {
+      "title": "Blades of Fire",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-06-30"
+    },
+    {
+      "title": "Black Desert",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-06-30"
+    },
+    {
+      "title": "Gitaroo Man",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "month": "2026-05",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for May: EA Sports FC 26, Wuchang: Fallen Feathers, Nine Sols",
+    "url": "https://blog.playstation.com/2026/04/29/playstation-plus-monthly-games-for-may-ea-sports-fc-26-wuchang-fallen-feathers-nine-sols/",
+    "publishedAt": "2026-04-29"
+  },
+  "availableFrom": "2026-05-05",
+  "availableUntil": "2026-06-02",
+  "games": [
+    {
+      "title": "EA Sports FC 26",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "availableUntil": "2026-06-16"
+    },
+    {
+      "title": "Wuchang: Fallen Feathers",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Nine Sols",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    }
+  ]
+}

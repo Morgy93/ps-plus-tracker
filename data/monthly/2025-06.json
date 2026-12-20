@@ -1,0 +1,43 @@
+{
+  "month": "2025-06",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for June: NBA 2K25, Alone in the Dark, Bomb Rush Cyberfunk, Destiny 2: The Final Shape",
+    "url": "https://blog.playstation.com/2025/05/28/playstation-plus-monthly-games-for-june-nba-2k25-alone-in-the-dark-bomb-rush-cyberfunk-destiny-2-the-final-shape/",
+    "publishedAt": "2025-05-28"
+  },
+  "availableFrom": "2025-06-03",
+  "availableUntil": "2025-06-30",
+  "games": [
+    {
+      "title": "NBA 2K25",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Alone in the Dark",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Bomb Rush Cyberfunk",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Destiny 2: The Final Shape",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    }
+  ]
+}

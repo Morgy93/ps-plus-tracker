@@ -1,0 +1,35 @@
+{
+  "month": "2026-06",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for June: Grounded Fully Yoked Edition, Nickelodeon All-Star Brawl 2, Warhammer 40,000: Darktide",
+    "url": "https://blog.playstation.com/2026/05/26/playstation-plus-monthly-games-for-june-grounded-fully-yoked-edition-nickelodeon-all-star-brawl-2-warhammer-40000-darktide/",
+    "publishedAt": "2026-05-26"
+  },
+  "availableFrom": "2026-06-02",
+  "availableUntil": "2026-07-06",
+  "games": [
+    {
+      "title": "Grounded Fully Yoked Edition",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Nickelodeon All-Star Brawl 2",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Warhammer 40,000: Darktide",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    }
+  ]
+}

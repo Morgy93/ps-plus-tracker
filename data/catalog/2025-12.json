@@ -1,0 +1,99 @@
+{
+  "month": "2025-12",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for December: Assassin’s Creed Mirage, Wo Long: Fallen Dynasty, Skate Story and more",
+    "url": "https://blog.playstation.com/2025/12/10/playstation-plus-game-catalog-for-december-assassins-creed-mirage-wo-long-fallen-dynasty-skate-story-and-more/",
+    "publishedAt": "2025-12-10"
+  },
+  "availableFrom": "2025-12-16",
+  "games": [
+    {
+      "title": "Assassin’s Creed Mirage",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Wo Long: Fallen Dynasty",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Skate Story",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2025-12-08"
+    },
+    {
+      "title": "Granblue Fantasy: Relink",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Planet Coaster 2",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Cat Quest III",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Lego Horizon Adventures",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Paw Patrol: Grand Prix",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Paw Patrol World",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Soulcalibur III",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

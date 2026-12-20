@@ -1,0 +1,124 @@
+{
+  "month": "2024-09",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for September: The Plucky Squire, Night in the Woods, Under The Waves and more",
+    "url": "https://blog.playstation.com/2024/09/11/playstation-plus-game-catalog-for-september-the-plucky-squire-night-in-the-woods-under-the-waves-and-more/",
+    "publishedAt": "2024-09-11"
+  },
+  "availableFrom": "2024-09-17",
+  "games": [
+    {
+      "title": "The Plucky Squire",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Under The Waves",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Night in the Woods",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Chernobylite",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Wild Card Football",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Space Engineers",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Road 96",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Ben 10",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Far Cry 5",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Pistol Whip",
+      "edition": null,
+      "platforms": [
+        "PS VR2"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Secret Agent Clank",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Sky Gunner",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Mister Mosquito",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

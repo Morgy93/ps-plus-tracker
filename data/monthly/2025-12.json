@@ -1,0 +1,49 @@
+{
+  "month": "2025-12",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for December: LEGO Horizon Adventures, Killing Floor 3, The Outlast Trials, more",
+    "url": "https://blog.playstation.com/2025/11/26/playstation-plus-monthly-games-for-december-lego-horizon-adventures-killing-floor-3-the-outlast-trials-more/",
+    "publishedAt": "2025-11-26"
+  },
+  "availableFrom": "2025-12-02",
+  "availableUntil": "2026-01-05",
+  "games": [
+    {
+      "title": "LEGO Horizon Adventures",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Killing Floor 3",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "The Outlast Trials",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Synduality Echo of Ada",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Neon White",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    }
+  ]
+}

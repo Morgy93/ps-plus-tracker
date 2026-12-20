@@ -1,0 +1,40 @@
+{
+  "month": "2025-12",
+  "date": "2025-12-16",
+  "sources": [
+    {
+      "title": "Games Leaving PS Plus in December Increased for a Second Time",
+      "url": "https://www.playstationlifestyle.net/2025/12/01/games-leaving-ps-plus-december-2025-update-2",
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "title": "List of Games Leaving PS Plus in December Quietly Increased",
+      "url": "https://www.playstationlifestyle.net/2025/11/27/list-of-games-leaving-ps-plus-december-2025-update",
+      "publishedAt": "2025-11-27"
+    },
+    {
+      "title": "Games Leaving PS Plus in December 2025 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2025/11/17/games-leaving-ps-plus-extra-premium-december-2025",
+      "publishedAt": "2025-11-17"
+    },
+    {
+      "title": "PS Plus - Sony nimmt euch im Dezember 2025 ganze 11 Spiele weg, darunter einige Hochkaräter",
+      "url": "https://www.gamepro.de/artikel/ps-plus-abgaenge-dezember-2025,3443150.html",
+      "publishedAt": "2025-12-15"
+    }
+  ],
+  "games": [
+    { "title": "River City Melee Mach!!", "platforms": [] },
+    { "title": "Touhou Genso Rondo: Bullet Ballet", "platforms": [] },
+    { "title": "11-11 Memories Retold", "platforms": [] },
+    { "title": "Forspoken", "platforms": [] },
+    { "title": "Battlefield 2042", "platforms": [] },
+    { "title": "Grand Theft Auto III – The Definitive Edition", "platforms": [] },
+    { "title": "Sonic Frontiers", "platforms": [] },
+    { "title": "Surviving Mars", "platforms": [] },
+    { "title": "Star Trek: Bridge Crew", "platforms": [] },
+    { "title": "Star Wars: Tales from the Galaxy’s Edge", "platforms": [] },
+    { "title": "Firefighting Simulator The Squad", "platforms": [] },
+    { "title": "Arcade Paradise VR", "platforms": [] }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "month": "2026-10",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for October: Mafia: The Old Country, Horizon Forbidden West, Mycopunk and more",
+    "url": "https://blog.playstation.com/2026/10/14/playstation-plus-game-catalog-for-october-mafia-the-old-country-horizon-forbidden-west-mycopunk-and-more/",
+    "publishedAt": "2026-10-14"
+  },
+  "availableFrom": "2026-10-20",
+  "games": [
+    {
+      "title": "Mafia: The Old Country",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Horizon Forbidden West",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Mycopunk",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Poppy Playtime: Chapter 2",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-10-27"
+    },
+    {
+      "title": "The Midnight Walk",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-10-14"
+    },
+    {
+      "title": "Tales of Arise",
+      "edition": "Beyond the Dawn Edition",
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-10-27"
+    },
+    {
+      "title": "Monster Energy Supercross 25 – The Official Video Game",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-10-27"
+    },
+    {
+      "title": "Dino Crisis 2",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "RollerCoaster Tycoon 3 Complete Edition",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

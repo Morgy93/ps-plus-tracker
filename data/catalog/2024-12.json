@@ -1,0 +1,142 @@
+{
+  "month": "2024-12",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for December: Sonic Frontiers, Forspoken, Rabbids: Party of Legends, WRC Generations and more",
+    "url": "https://blog.playstation.com/2024/12/11/playstation-plus-game-catalog-for-december-sonic-frontiers-forspoken-rabbids-party-of-legends-wrc-generations-and-more/",
+    "publishedAt": "2024-12-11"
+  },
+  "availableFrom": "2024-12-17",
+  "games": [
+    {
+      "title": "Sonic Frontiers",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Forspoken",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Rabbids: Party of Legends",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "WRC Generations",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "F.I.S.T.: Forged In Shadow Torch",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Jurassic World Evolution 2",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Coffee Talk",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Coffee Talk Episode 2: Hibiscus & Butterfly",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "A Space for the Unbound",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "PHOGS",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Biped",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Sly 2: Band of Thieves",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Sly 3: Honor Among Thieves",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Jak and Daxter: The Precursor Legacy",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Star Wars: Tales from the Galaxy’s Edge",
+      "edition": null,
+      "platforms": [
+        "PS VR2"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "month": "2026-08",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for August: Helldivers 2, Kingdom Come Deliverance II, Vampire Survivors, Hell is Us and more",
+    "url": "https://blog.playstation.com/2026/08/12/playstation-plus-game-catalog-for-august-helldivers-2-kingdom-come-deliverance-ii-vampire-survivors-hell-is-us-and-more/",
+    "publishedAt": "2026-08-12"
+  },
+  "availableFrom": "2026-08-18",
+  "games": [
+    {
+      "title": "Helldivers 2",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-08-12"
+    },
+    {
+      "title": "Kingdom Come: Deliverance II",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Vampire Survivors",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Hell is Us",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-08-25"
+    },
+    {
+      "title": "Umamusume Pretty Derby – Party Dash",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-08-25"
+    },
+    {
+      "title": "Two Point Museum",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-08-25"
+    },
+    {
+      "title": "Metro Exodus",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-08-25"
+    },
+    {
+      "title": "Dying Light 2",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-08-25"
+    },
+    {
+      "title": "Onimusha: Dawn of Dreams",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Disney’s Atlantis: The Lost Empire",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

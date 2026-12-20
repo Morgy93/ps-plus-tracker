@@ -1,0 +1,119 @@
+{
+  "month": "2024-05",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for May: Red Dead Redemption 2, Deceive Inc., Crime Boss: Rockay City and more",
+    "url": "https://blog.playstation.com/2024/05/15/playstation-plus-game-catalog-for-may-red-dead-redemption-2-deceive-inc-crime-boss-rockay-city-and-more/",
+    "publishedAt": "2024-05-15"
+  },
+  "availableFrom": "2024-05-21",
+  "games": [
+    {
+      "title": "Red Dead Redemption 2",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Deceive Inc.",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "The Sims 4 City Living",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Crime Boss: Rockay City",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "The Settlers: New Allies",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Stranded: Alien Dawn",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Cat Quest",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Cat Quest II",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "The LEGO Movie 2 Videogame",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Watch Dogs",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "2Xtreme",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "G-Police",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Worms Pinball",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

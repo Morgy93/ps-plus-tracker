@@ -1,0 +1,27 @@
+{
+  "month": "2026-08",
+  "date": "2026-08-18",
+  "sources": [
+    {
+      "title": "9 PS Plus Extra Game Removals for August 2026 Confirmed",
+      "url": "https://www.pushsquare.com/news/2026/07/9-ps-plus-extra-game-removals-for-august-2026-confirmed",
+      "publishedAt": "2026-07-21"
+    },
+    {
+      "title": "Games Leaving PlayStation Plus in August 2026 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2026/07/21/games-leaving-ps-plus-extra-premium-august-2026",
+      "publishedAt": "2026-07-21"
+    }
+  ],
+  "games": [
+    { "title": "Earth Defense Force 6", "platforms": ["PS5", "PS4"] },
+    { "title": "Unicorn Overlord", "platforms": ["PS5", "PS4"] },
+    { "title": "Harold Halibut", "platforms": ["PS5"] },
+    { "title": "Clash: Artifacts of Chaos", "platforms": ["PS5", "PS4"] },
+    { "title": "Dead Island 2", "platforms": ["PS5", "PS4"] },
+    { "title": "Roki", "platforms": ["PS5"] },
+    { "title": "Onee Chanbara Origin", "platforms": ["PS4"] },
+    { "title": "Bomber Crew", "platforms": ["PS4"] },
+    { "title": "Space Crew: Legendary Edition", "platforms": ["PS4"] }
+  ]
+}

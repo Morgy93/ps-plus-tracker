@@ -1,0 +1,102 @@
+{
+  "month": "2026-09",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for September: RuneScape: Dragonwilds, WWE 2K26, Ball x Pit, Date Everything! and more",
+    "url": "https://blog.playstation.com/2026/09/09/playstation-plus-game-catalog-for-september-runescape-dragonwilds-wwe-2k26-ball-x-pit-date-everything-and-more/",
+    "publishedAt": "2026-09-09"
+  },
+  "availableFrom": "2026-09-15",
+  "games": [
+    {
+      "title": "RuneScape: Dragonwilds",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "WWE 2K26",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Ball x Pit",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-09-22"
+    },
+    {
+      "title": "Date Everything!",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-09-09"
+    },
+    {
+      "title": "Slitterhead",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-09-22"
+    },
+    {
+      "title": "Ninja Gaiden: Ragebound",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-09-29"
+    },
+    {
+      "title": "Dungeons of Hinterberg",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-09-29"
+    },
+    {
+      "title": "Sniper Elite: Resistance",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-09-29"
+    },
+    {
+      "title": "Mega Man X Command Mission",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Metro Redux",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

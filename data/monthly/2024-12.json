@@ -1,0 +1,35 @@
+{
+  "month": "2024-12",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for December: It Takes Two, Aliens: Dark Descent, Temtem",
+    "url": "https://blog.playstation.com/2024/11/27/playstation-plus-monthly-games-for-december-it-takes-two-aliens-dark-descent-temtem/",
+    "publishedAt": "2024-11-27"
+  },
+  "availableFrom": "2024-12-03",
+  "availableUntil": "2025-01-06",
+  "games": [
+    {
+      "title": "It Takes Two",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Aliens: Dark Descent",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Temtem",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    }
+  ]
+}

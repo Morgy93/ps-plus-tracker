@@ -1,0 +1,44 @@
+{
+  "month": "2024-05",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for May: EA Sports FC 24, Ghostrunner 2, Tunic, Destiny 2: Lightfall",
+    "url": "https://blog.playstation.com/2024/05/01/playstation-plus-monthly-games-for-may-ea-sports-fc-24-ghostrunner-2-tunic-destiny-2-lightfall/",
+    "publishedAt": "2024-05-01"
+  },
+  "availableFrom": "2024-05-07",
+  "availableUntil": "2024-06-03",
+  "games": [
+    {
+      "title": "EA Sports FC 24 Standard Edition",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "availableUntil": "2024-06-18"
+    },
+    {
+      "title": "Ghostrunner 2",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Tunic",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Destiny 2: Lightfall",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    }
+  ]
+}

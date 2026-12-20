@@ -1,0 +1,31 @@
+{
+  "month": "2026-07",
+  "date": "2026-07-21",
+  "sources": [
+    {
+      "title": "Games Leaving PS Plus in August Revealed, July List Updated",
+      "url": "https://www.playstationlifestyle.net/2026/06/25/games-leaving-ps-plus-extra-premium-july-august-2026",
+      "publishedAt": "2026-06-25"
+    },
+    {
+      "title": "12 PS Plus Extra Game Removals for July 2026 Confirmed",
+      "url": "https://www.pushsquare.com/news/2026/06/12-ps-plus-extra-game-removals-for-july-2026-confirmed",
+      "publishedAt": "2026-06-16"
+    },
+    {
+      "title": "Games Leaving PS Plus in July 2026 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2026/06/15/games-leaving-ps-plus-extra-premium-july-2026",
+      "publishedAt": "2026-06-15"
+    }
+  ],
+  "games": [
+    { "title": "The Jackbox Party Pack 9", "platforms": [] },
+    { "title": "Risk of Rain 2", "platforms": ["PS5", "PS4"] },
+    { "title": "Tropico 6", "platforms": ["PS5", "PS4"] },
+    { "title": "Source of Madness", "platforms": ["PS5", "PS4"] },
+    { "title": "Cursed to Golf", "platforms": ["PS5", "PS4"] },
+    { "title": "Hundred Days - Winemaking Simulator", "platforms": ["PS5", "PS4"] },
+    { "title": "Get Even", "platforms": ["PS4"] },
+    { "title": "Infinite Minigolf", "platforms": ["PS4"] }
+  ]
+}

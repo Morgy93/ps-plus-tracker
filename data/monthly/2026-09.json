@@ -1,0 +1,42 @@
+{
+  "month": "2026-09",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for September – Sniper Elite: Resistance, MLB The Show 26, Wobbly Life, Chained Echoes",
+    "url": "https://blog.playstation.com/2026/08/26/playstation-plus-monthly-games-for-september-sniper-elite-resistance-mlb-the-show-26-wobbly-life-chained-echoes/",
+    "publishedAt": "2026-08-26"
+  },
+  "availableFrom": "2026-09-01",
+  "availableUntil": "2026-10-05",
+  "games": [
+    {
+      "title": "Sniper Elite: Resistance",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "MLB The Show 26",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Wobbly Life",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Chained Echoes",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ]
+    }
+  ]
+}

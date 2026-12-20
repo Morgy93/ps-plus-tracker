@@ -1,0 +1,24 @@
+{
+  "month": "2027-01",
+  "date": "2027-01-19",
+  "sources": [
+    {
+      "title": "6 PS Plus Extra Game Removals for January 2027 Confirmed",
+      "url": "https://www.pushsquare.com/news/2026/12/6-ps-plus-extra-game-removals-for-january-2027-confirmed",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "title": "Diese Spiele verlassen PlayStation Plus Extra im Januar 2027",
+      "url": "https://www.gamepro.de/artikel/ps-plus-abgaenge-januar-2027,3465192.html",
+      "publishedAt": "2026-12-16"
+    }
+  ],
+  "games": [
+    { "title": "Resident Evil Village", "platforms": ["PS5", "PS4"] },
+    { "title": "Like a Dragon: Infinite Wealth", "platforms": ["PS5", "PS4"] },
+    { "title": "Tin Hearts", "platforms": ["PS5", "PS4"] },
+    { "title": "No More Heroes 3", "platforms": ["PS5", "PS4"] },
+    { "title": "Tails Noir", "platforms": ["PS5", "PS4"] },
+    { "title": "Omega Quintet", "platforms": ["PS4"] }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "month": "2025-05",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for May: Sand Land, Soul Hackers 2, Five Nights at Freddy’s: Help Wanted, Battlefield V and more",
+    "url": "https://blog.playstation.com/2025/05/14/playstation-plus-game-catalog-for-may-sand-land-soul-hackers-2-five-nights-at-freddys-help-wanted-battlefield-v-and-more/",
+    "publishedAt": "2025-05-14"
+  },
+  "availableFrom": "2025-05-20",
+  "games": [
+    {
+      "title": "Sand Land",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Soul Hackers 2",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Five Nights at Freddy’s: Help Wanted",
+      "edition": "Full Time Edition",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Battlefield V",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "S.T.A.L.K.E.R.: Legends of the Zone Trilogy",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Granblue Fantasy Versus: Rising",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Humankind",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Story of Seasons: A Wonderful Life",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Gloomhaven Mercenaries Edition",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Battle Engine Aquila",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

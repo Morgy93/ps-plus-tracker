@@ -1,0 +1,35 @@
+{
+  "month": "2025-05",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for May: Ark: Survival Ascended, Balatro, Warhammer 40,000: Boltgun",
+    "url": "https://blog.playstation.com/2025/04/30/playstation-plus-monthly-games-for-may-ark-survival-ascended-balatro-warhammer-40000-boltgun/",
+    "publishedAt": "2025-04-30"
+  },
+  "availableFrom": "2025-05-06",
+  "availableUntil": "2025-06-02",
+  "games": [
+    {
+      "title": "Ark: Survival Ascended",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Balatro",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Warhammer 40,000: Boltgun",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    }
+  ]
+}

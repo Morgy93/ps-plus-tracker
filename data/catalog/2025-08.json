@@ -1,0 +1,87 @@
+{
+  "month": "2025-08",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for August: Mortal Kombat 1, Marvel’s Spider-Man, Sword of the Sea, Earth Defense Force 6 and more",
+    "url": "https://blog.playstation.com/2025/08/13/playstation-plus-game-catalog-for-august-mortal-kombat-1-marvels-spider-man-sword-of-the-sea-earth-defense-force-6-and-more/",
+    "publishedAt": "2025-08-13"
+  },
+  "availableFrom": "2025-08-19",
+  "games": [
+    {
+      "title": "Mortal Kombat 1",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Marvel’s Spider-Man",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Sword of the Sea",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Earth Defense Force 6",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Unicorn Overlord",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Atelier Ryza 3 Alchemist of the End & the Secret Key",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Indika",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Harold Halibut",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Coral Island",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "month": "2026-09",
+  "date": "2026-09-15",
+  "sources": [
+    {
+      "title": "7 PS Plus Extra, Premium Game Removals for September 2026 Confirmed",
+      "url": "https://www.pushsquare.com/news/2026/08/7-ps-plus-extra-premium-game-removals-for-september-2026-confirmed",
+      "publishedAt": "2026-08-18"
+    },
+    {
+      "title": "PS Plus Premium hat schon wenig Klassiker zu bieten und zwei davon fliegen jetzt auch noch raus – weil ein Re-Release ansteht",
+      "url": "https://www.gamepro.de/artikel/ps-plus-extra-premium-september-2026-abgaenge,3458303.html",
+      "publishedAt": "2026-08-20"
+    },
+    {
+      "title": "Games Leaving PlayStation Plus in September 2026 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2026/08/17/games-leaving-ps-plus-extra-premium-september-2026",
+      "publishedAt": "2026-08-17"
+    }
+  ],
+  "games": [
+    { "title": "EA Sports Madden NFL 26", "platforms": ["PS5"] },
+    { "title": "Persona 5 Tactica", "platforms": ["PS5", "PS4"] },
+    { "title": "Toy Story 2: Buzz Lightyear to the Rescue", "platforms": [] },
+    { "title": "Toy Story 3", "platforms": [] },
+    { "title": "Shadowrun Returns", "platforms": ["PS5", "PS4"] },
+    { "title": "Shadowrun: Hong Kong - Extended Edition", "platforms": ["PS5", "PS4"] },
+    { "title": "Shadowrun: Dragonfall - Director's Cut", "platforms": ["PS5", "PS4"] }
+  ]
+}

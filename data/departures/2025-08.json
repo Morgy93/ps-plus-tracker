@@ -1,0 +1,36 @@
+{
+  "month": "2025-08",
+  "date": "2025-08-19",
+  "sources": [
+    {
+      "title": "PS Plus nimmt euch im August wieder 13 Spiele auf einmal weg - darunter ein absolutes RPG-Meisterwerk",
+      "url": "https://www.gamepro.de/artikel/ps-plus-extra-august-2025-spiele-abgaenge,3436298.html",
+      "publishedAt": "2025-07-16"
+    },
+    {
+      "title": "Games Leaving PS Plus in August 2025 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2025/07/15/games-leaving-ps-plus-extra-premium-august-2025",
+      "publishedAt": "2025-07-15"
+    },
+    {
+      "title": "PS Plus Extra & Premium Games Leaving In August 2025 Confirmed, Includes Star Wars: Jedi Survivor",
+      "url": "https://www.psu.com/news/ps-plus-extra-premium-games-leaving-in-august-2025-confirmed-includes-star-wars-jedi-survivor/",
+      "publishedAt": "2025-07-15"
+    }
+  ],
+  "games": [
+    { "title": "The Witcher 3: Wild Hunt", "platforms": [] },
+    { "title": "Star Wars Jedi: Survivor", "platforms": [] },
+    { "title": "Wild Hearts Standard Edition", "platforms": [] },
+    { "title": "TopSpin 2K25", "platforms": [] },
+    { "title": "Ride 5", "platforms": [] },
+    { "title": "Sword Art Online: Last Recollection", "platforms": [] },
+    { "title": "Sword Art Online: Alicization Lycoris", "platforms": [] },
+    { "title": "Sword Art Online: Fatal Bullet", "platforms": [] },
+    { "title": "Sword Art Online: Hollow Realization", "platforms": [] },
+    { "title": "Sword Art Online: Lost Song", "platforms": [] },
+    { "title": "Naruto to Boruto: Shinobi Striker", "platforms": [] },
+    { "title": "Bugsnax", "platforms": [] },
+    { "title": "Vacation Simulator", "platforms": [] }
+  ]
+}

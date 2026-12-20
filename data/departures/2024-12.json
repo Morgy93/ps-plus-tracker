@@ -1,0 +1,39 @@
+{
+  "month": "2024-12",
+  "date": "2024-12-17",
+  "sources": [
+    {
+      "title": "List of Games Leaving PS Plus in December 2024 Quietly Updated",
+      "url": "https://www.playstationlifestyle.net/2024/12/04/games-leaving-ps-plus-extra-premium-december-2024-list-update",
+      "publishedAt": "2024-12-04"
+    },
+    {
+      "title": "PS Plus: Im Dezember 2024 werden euch wieder 16 Spiele weggenommen - Das sind alle Abgänge der Extra-Bibliothek",
+      "url": "https://www.gamepro.de/artikel/ps-plus-dezember-2024-abgaenge,3423811.html",
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "title": "Games Leaving PS Plus in December Also Include Acclaimed Shooter",
+      "url": "https://www.playstationlifestyle.net/2024/11/20/games-leaving-ps-plus-december-2024-updated-list",
+      "publishedAt": "2024-11-20"
+    }
+  ],
+  "games": [
+    { "title": "Metal: Hellsinger", "platforms": [] },
+    { "title": "Soulstice", "platforms": [] },
+    { "title": "Vampire: The Masquerade – Coteries of New York", "platforms": [] },
+    { "title": "Mega Man 11", "platforms": [] },
+    { "title": "Mega Man Legacy Collection", "platforms": [] },
+    { "title": "Mega Man Legacy Collection 2", "platforms": [] },
+    { "title": "Judgment", "platforms": [] },
+    { "title": "Stranger of Paradise: Final Fantasy Origin", "platforms": [] },
+    { "title": "Dead Island Definitive Edition", "platforms": [] },
+    { "title": "Dead Island: Riptide Definitive Edition", "platforms": [] },
+    { "title": "Moonscars", "platforms": [] },
+    { "title": "Grime", "platforms": [] },
+    { "title": "Tinykin", "platforms": [] },
+    { "title": "Prodeus", "platforms": [] },
+    { "title": "GigaBash", "platforms": [] },
+    { "title": "Evil Genius 2: World Domination", "platforms": [] }
+  ]
+}

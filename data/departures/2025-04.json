@@ -1,0 +1,27 @@
+{
+  "month": "2025-04",
+  "date": "2025-04-15",
+  "sources": [
+    {
+      "title": "Popular Game Apparently Leaving PS Plus Without Notice",
+      "url": "https://www.playstationlifestyle.net/2025/03/27/games-leaving-ps-plus-april-2025-updated",
+      "publishedAt": "2025-03-27"
+    },
+    {
+      "title": "Games Leaving PS Plus in April 2025 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2025/03/17/games-leaving-ps-plus-extra-premium-april-2025",
+      "publishedAt": "2025-03-17"
+    }
+  ],
+  "games": [
+    { "title": "Disco Elysium – The Final Cut", "platforms": [] },
+    { "title": "Animal Well", "platforms": [] },
+    { "title": "Tales of Kenzera: Zau", "platforms": [] },
+    { "title": "Kena: Bridge of Spirits", "platforms": [] },
+    { "title": "Slay the Spire", "platforms": [] },
+    { "title": "Deliver Us Mars", "platforms": [] },
+    { "title": "Miasma Chronicles", "platforms": [] },
+    { "title": "Stray Blade", "platforms": [] },
+    { "title": "Nour: Play With Your Food", "platforms": [] }
+  ]
+}

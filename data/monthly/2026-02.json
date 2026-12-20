@@ -1,0 +1,42 @@
+{
+  "month": "2026-02",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for February: Undisputed, Subnautica: Below Zero, Ultros, Ace Combat 7: Skies Unknown",
+    "url": "https://blog.playstation.com/2026/01/28/playstation-plus-monthly-games-for-february-undisputed-subnautica-below-zero-ultros-ace-combat-7-skies-unknown/",
+    "publishedAt": "2026-01-28"
+  },
+  "availableFrom": "2026-02-03",
+  "availableUntil": "2026-03-02",
+  "games": [
+    {
+      "title": "Undisputed",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Subnautica: Below Zero",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Ultros",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Ace Combat 7: Skies Unknown",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ]
+    }
+  ]
+}

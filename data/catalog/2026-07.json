@@ -1,0 +1,91 @@
+{
+  "month": "2026-07",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for July – Avatar: Frontiers of Pandora, Rise of the Ronin, Firefighting Simulator: Ignite and more",
+    "url": "https://blog.playstation.com/2026/07/15/playstation-plus-game-catalog-for-july-avatar-frontiers-of-pandora-rise-of-the-ronin-firefighting-simulator-ignite-and-more/",
+    "publishedAt": "2026-07-15"
+  },
+  "availableFrom": "2026-07-21",
+  "games": [
+    {
+      "title": "Avatar: Frontiers of Pandora",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Rise of the Ronin",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-07-15"
+    },
+    {
+      "title": "Firefighting Simulator: Ignite",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Mighty Morphin Power Rangers: Rita’s Rewind",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-07-28"
+    },
+    {
+      "title": "Dying Light",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-07-28"
+    },
+    {
+      "title": "Citizen Sleeper 2: Starward Vector",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-07-28"
+    },
+    {
+      "title": "Snow Bros. Wonderland",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra",
+      "availableFrom": "2026-07-28"
+    },
+    {
+      "title": "Psi-Ops: The Mindgate Conspiracy",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Indigo Prophecy",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

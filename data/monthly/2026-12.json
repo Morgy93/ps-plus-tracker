@@ -1,0 +1,35 @@
+{
+  "month": "2026-12",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for December: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
+    "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
+    "publishedAt": "2026-11-25"
+  },
+  "availableFrom": "2026-12-01",
+  "availableUntil": "2027-01-04",
+  "games": [
+    {
+      "title": "Tony Hawk’s Pro Skater 3+4",
+      "edition": "Cross-Gen Edition",
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Dragon Ball Xenoverse 2",
+      "edition": null,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Amnesia: The Bunker",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ]
+    }
+  ]
+}

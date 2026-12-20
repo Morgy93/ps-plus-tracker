@@ -1,0 +1,35 @@
+{
+  "month": "2024-01",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for January: A Plague Tale: Requiem, Evil West, Nobody Saves the World",
+    "url": "https://blog.playstation.com/2023/12/27/playstation-plus-monthly-games-for-january-a-plague-tale-requiem-evil-west-nobody-saves-the-world/",
+    "publishedAt": "2023-12-27"
+  },
+  "availableFrom": "2024-01-02",
+  "availableUntil": "2024-02-05",
+  "games": [
+    {
+      "title": "A Plague Tale: Requiem",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Evil West",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Nobody Saves the World",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    }
+  ]
+}

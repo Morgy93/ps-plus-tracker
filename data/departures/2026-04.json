@@ -1,0 +1,30 @@
+{
+  "month": "2026-04",
+  "date": "2026-04-21",
+  "sources": [
+    {
+      "title": "Full List of PS Plus Extra Game Removals for April 2026 Confirmed",
+      "url": "https://www.pushsquare.com/news/2026/03/full-list-of-ps-plus-extra-game-removals-for-april-2026-confirmed",
+      "publishedAt": "2026-03-30"
+    },
+    {
+      "title": "List of Games Leaving PS Plus in April 2026 Quietly Updated",
+      "url": "https://www.playstationlifestyle.net/2026/03/25/games-leaving-ps-plus-april-updated-march-25",
+      "publishedAt": "2026-03-25"
+    },
+    {
+      "title": "Games Leaving PS Plus in April 2026 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2026/03/19/games-leaving-ps-plus-extra-premium-april-2026",
+      "publishedAt": "2026-03-19"
+    }
+  ],
+  "games": [
+    { "title": "EA Sports PGA Tour", "platforms": ["PS5"] },
+    { "title": "Lost Records: Bloom & Rage – Tape 1", "platforms": ["PS5"] },
+    { "title": "Lost Records: Bloom & Rage – Tape 2", "platforms": ["PS5"] },
+    { "title": "Dave the Diver", "platforms": ["PS5", "PS4"] },
+    { "title": "Spitlings", "platforms": ["PS4"] },
+    { "title": "TowerFall Ascension", "platforms": ["PS4"] },
+    { "title": "Disaster Report 4: Summer Memories", "platforms": ["PS4"] }
+  ]
+}

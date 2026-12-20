@@ -1,0 +1,42 @@
+{
+  "month": "2024-11",
+  "date": "2024-11-19",
+  "sources": [
+    {
+      "title": "Games Leaving PS Plus Next Week Also Include 2023 Title",
+      "url": "https://www.playstationlifestyle.net/2024/11/11/games-leaving-ps-plus-november-2024-final-list",
+      "publishedAt": "2024-11-11"
+    },
+    {
+      "title": "PS Plus: Im November 2024 werden euch gleich 18 Spiele weggenommen - darunter eines der besten Open World-Spiele aller Zeiten",
+      "url": "https://www.gamepro.de/artikel/ps-plus-extra-abgaenge-november-2024,3421278.html",
+      "publishedAt": "2024-10-17"
+    },
+    {
+      "title": "Games Leaving PS Plus in November Include Beloved Franchise",
+      "url": "https://www.playstationlifestyle.net/2024/10/15/list-games-leaving-ps-plus-november-2024-announced",
+      "publishedAt": "2024-10-15"
+    }
+  ],
+  "games": [
+    { "title": "Kingdom Hearts HD 1.5 + 2.5 ReMIX", "platforms": ["PS4"] },
+    { "title": "Kingdom Hearts HD 2.8 Final Chapter Prologue", "platforms": ["PS4"] },
+    { "title": "Kingdom Hearts III", "platforms": ["PS4"] },
+    { "title": "Kingdom Hearts: Melody of Memory", "platforms": ["PS4"] },
+    { "title": "Red Dead Redemption 2", "platforms": ["PS4"] },
+    { "title": "Grand Theft Auto: San Andreas – The Definitive Edition", "platforms": ["PS5", "PS4"] },
+    { "title": "Dragon’s Dogma: Dark Arisen", "platforms": ["PS4"] },
+    { "title": "Chorus", "platforms": ["PS5", "PS4"] },
+    { "title": "The Sims 4 City Living", "platforms": ["PS4"] },
+    { "title": "Mobile Suit Gundam Extreme Vs. Maxiboost On", "platforms": ["PS4"] },
+    { "title": "Superliminal", "platforms": ["PS5", "PS4"] },
+    { "title": "Eiyuden Chronicle: Rising", "platforms": ["PS5", "PS4"] },
+    { "title": "Klonoa Phantasy Reverie Series", "platforms": ["PS5", "PS4"] },
+    { "title": "Teardown", "platforms": ["PS5"] },
+    { "title": "What Remains of Edith Finch", "platforms": ["PS5", "PS4"] },
+    { "title": "Overcooked! 2", "platforms": ["PS4"] },
+    { "title": "Blasphemous", "platforms": ["PS4"] },
+    { "title": "Moving Out", "platforms": ["PS4"] },
+    { "title": "Wild Card Football", "platforms": [] }
+  ]
+}

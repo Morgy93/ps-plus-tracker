@@ -1,0 +1,34 @@
+{
+  "month": "2025-01",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for Jan 2025: Suicide Squad: Kill the Justice League, Need for Speed Hot Pursuit Remastered, The Stanley Parable: Ultra Deluxe",
+    "url": "https://blog.playstation.com/2025/01/01/playstation-plus-monthly-games-for-jan-2025-suicide-squad-kill-the-justice-league-need-for-speed-hot-pursuit-remastered-the-stanley-parable-ultra-deluxe/",
+    "publishedAt": "2025-01-01"
+  },
+  "availableFrom": "2025-01-07",
+  "availableUntil": "2025-02-03",
+  "games": [
+    {
+      "title": "Suicide Squad: Kill the Justice League",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Need for Speed Hot Pursuit Remastered",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ]
+    },
+    {
+      "title": "The Stanley Parable: Ultra Deluxe",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    }
+  ]
+}

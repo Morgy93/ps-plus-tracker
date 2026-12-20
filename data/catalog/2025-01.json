@@ -1,0 +1,107 @@
+{
+  "month": "2025-01",
+  "source": {
+    "title": "PlayStation Plus Game Catalog for January: God of War Ragnarök, Like a Dragon Gaiden: The Man Who Erased His Name, Atlas Fallen: Reign of Sand, and more",
+    "url": "https://blog.playstation.com/2025/01/15/playstation-plus-game-catalog-for-january-god-of-war-ragnarok-like-a-dragon-gaiden-the-man-who-erased-his-name-atlas-fallen-reign-of-sand-and-more/",
+    "publishedAt": "2025-01-15"
+  },
+  "availableFrom": "2025-01-21",
+  "games": [
+    {
+      "title": "God of War Ragnarök",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Like a Dragon Gaiden: The Man Who Erased His Name",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Atlas Fallen: Reign Of Sand",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "SD Gundam Battle Alliance",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Sayonara Wild Hearts",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "ANNO: Mutationem",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Orcs Must Die 3",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Citizen Sleeper",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Poker Club",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ],
+      "tier": "extra"
+    },
+    {
+      "title": "Indiana Jones and the Staff of Kings",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    },
+    {
+      "title": "Medievil II",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "tier": "premium"
+    }
+  ]
+}

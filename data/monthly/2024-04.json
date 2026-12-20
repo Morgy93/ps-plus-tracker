@@ -1,0 +1,34 @@
+{
+  "month": "2024-04",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for April: Immortals of Aveum, Minecraft Legends, Skul: The Hero Slayer",
+    "url": "https://blog.playstation.com/2024/03/27/playstation-plus-monthly-games-for-april-immortals-of-aveum-minecraft-legends-skul-the-hero-slayer/",
+    "publishedAt": "2024-03-27"
+  },
+  "availableFrom": "2024-04-02",
+  "availableUntil": "2024-05-06",
+  "games": [
+    {
+      "title": "Immortals of Aveum",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Minecraft Legends",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Skul: The Hero Slayer",
+      "edition": null,
+      "platforms": [
+        "PS4"
+      ]
+    }
+  ]
+}

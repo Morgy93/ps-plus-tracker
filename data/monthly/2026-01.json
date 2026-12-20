@@ -1,0 +1,35 @@
+{
+  "month": "2026-01",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for January: Need for Speed Unbound, Disney Epic Mickey: Rebrushed, Core Keeper",
+    "url": "https://blog.playstation.com/2025/12/31/playstation-plus-monthly-games-for-january-need-for-speed-unbound-disney-epic-mickey-rebrushed-core-keeper/",
+    "publishedAt": "2025-12-31"
+  },
+  "availableFrom": "2026-01-06",
+  "availableUntil": "2026-02-02",
+  "games": [
+    {
+      "title": "Need For Speed Unbound",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Disney Epic Mickey: Rebrushed",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Core Keeper",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    }
+  ]
+}

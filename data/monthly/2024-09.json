@@ -1,0 +1,36 @@
+{
+  "month": "2024-09",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for September: Quidditch Champions, MLB The Show 24, Little Nightmares II",
+    "url": "https://blog.playstation.com/2024/08/28/playstation-plus-monthly-games-for-september-quidditch-champions-mlb-the-show-24-little-nightmares-ii/",
+    "publishedAt": "2024-08-28"
+  },
+  "availableFrom": "2024-09-03",
+  "availableUntil": "2024-09-30",
+  "games": [
+    {
+      "title": "Quidditch Champions",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "MLB The Show 24",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Little Nightmares II",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    }
+  ]
+}

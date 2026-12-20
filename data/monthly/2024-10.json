@@ -1,0 +1,35 @@
+{
+  "month": "2024-10",
+  "source": {
+    "title": "PlayStation Plus Monthly Games for October: WWE 2K24, Dead Space, Doki Doki Literature Club Plus!",
+    "url": "https://blog.playstation.com/2024/09/24/playstation-plus-monthly-games-for-october-wwe-2k24-dead-space-doki-doki-literature-club-plus/",
+    "publishedAt": "2024-09-24"
+  },
+  "availableFrom": "2024-10-01",
+  "availableUntil": "2024-11-04",
+  "games": [
+    {
+      "title": "WWE 2K24",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Dead Space",
+      "edition": null,
+      "platforms": [
+        "PS5"
+      ]
+    },
+    {
+      "title": "Doki Doki Literature Club Plus!",
+      "edition": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    }
+  ]
+}
