@@ -5,6 +5,7 @@
  *
  *   node scripts/pending.js          human-readable
  *   node scripts/pending.js --json   { title, body, tasks } for the update workflow
+ *   node scripts/pending.js --today YYYY-MM-DD   report as of that date instead of today
  */
 
 import fs from 'node:fs';
@@ -14,7 +15,19 @@ import { discoverPosts } from './lib/blog.js';
 import { pendingUpdates } from './lib/pending.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
-const today = new Date().toISOString().slice(0, 10);
+const todayIndex = process.argv.indexOf('--today');
+let today = new Date().toISOString().slice(0, 10);
+if (todayIndex !== -1) {
+  const value = process.argv[todayIndex + 1];
+  const time = Date.parse(`${value}T00:00:00Z`);
+  const valid = /^\d{4}-\d{2}-\d{2}$/.test(value ?? '')
+    && !Number.isNaN(time) && new Date(time).toISOString().slice(0, 10) === value;
+  if (!valid) {
+    console.error(`Invalid --today value "${value ?? ''}": expected YYYY-MM-DD.`);
+    process.exit(1);
+  }
+  today = value;
+}
 const year = Number(today.slice(0, 4));
 
 const urls = await discoverPosts([year - 1, year]);

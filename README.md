@@ -70,6 +70,9 @@ npm test         # parser, model and data checks
 npm run serve    # preview the site at http://localhost:8080
 ```
 
+`node scripts/pending.js --today 2027-01-20` shows what would be pending on
+that date.
+
 `node scripts/fetch.js --since 2024` re-reads every post since 2024,
 `--url <post>` a single one; `--force` overwrites existing files (and with them
 any manual corrections).
