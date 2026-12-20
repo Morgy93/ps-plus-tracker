@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PS Plus Tracker – monthly games, what leaves the catalog, and what might be next</title>
+  <meta name="description" content="This month's PlayStation Plus games, the games leaving the Game Catalog, and a forecast of which ones are likely to leave next.">
+  <meta name="color-scheme" content="dark">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a63d8'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%23ffd23f' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="PS Plus Tracker">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">PS Plus Tracker</span>
+      </a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#monthly">Monthly Games</a>
+        <a href="#leaving">Leaving</a>
+        <a href="#forecast">Forecast</a>
+        <a href="#browse">Browse</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <section class="hero" id="monthly" aria-labelledby="monthly-title">
+      <div class="wrap">
+        <p class="eyebrow">Monthly Games · all plans</p>
+        <div id="monthly-content"><p class="placeholder">Loading…</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="leaving" aria-labelledby="leaving-title">
+      <div class="wrap">
+        <p class="eyebrow">Game Catalog · Extra &amp; Premium</p>
+        <h2 id="leaving-title">Leaving the catalog</h2>
+        <p class="lede">Once a game leaves the Game Catalog you lose access to it, so finish these first.</p>
+        <div id="leaving-content"><p class="placeholder">Loading…</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="forecast" aria-labelledby="forecast-title">
+      <div class="wrap">
+        <p class="eyebrow">Forecast · not announced</p>
+        <div id="forecast-content"><p class="placeholder">Loading…</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="browse" aria-labelledby="browse-title">
+      <div class="wrap">
+        <p class="eyebrow">Archive</p>
+        <h2 id="browse-title">Browse everything</h2>
+        <div class="browse-controls">
+          <input type="search" id="search" placeholder="Search a game…" aria-label="Search a game" autocomplete="off">
+          <div class="chips" id="filters" role="group" aria-label="Filter"></div>
+        </div>
+        <div id="browse-content" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p id="data-status"></p>
+      <p>
+        Lineups are taken from the US <a href="https://blog.playstation.com/category/playstation-plus/" rel="noopener">PlayStation.Blog</a>;
+        catalog departures from the PlayStation Store's “Last Chance to Play” list as reported by the linked sources.
+        Lineups and dates can differ by region. The forecast is an estimate based on past departures, not an announcement.
+      </p>
+      <p>Unofficial fan project, not affiliated with Sony Interactive Entertainment. PlayStation is a trademark of Sony Interactive Entertainment Inc.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
