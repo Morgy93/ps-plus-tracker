@@ -1,0 +1,25 @@
+{
+  "name": "ps-plus-tracker",
+  "version": "1.0.0",
+  "description": "Tracks the PlayStation Plus monthly games, the games leaving the Game Catalog and which ones are likely to leave next",
+  "scripts": {
+    "fetch": "node scripts/fetch.js",
+    "build": "node scripts/build.js",
+    "check": "node scripts/build.js --check",
+    "test": "node --test",
+    "serve": "python3 -m http.server 8080 --directory docs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "playstation",
+    "ps-plus",
+    "games",
+    "tracker"
+  ],
+  "author": "",
+  "license": "MIT",
+  "private": true,
+  "type": "module"
+}
