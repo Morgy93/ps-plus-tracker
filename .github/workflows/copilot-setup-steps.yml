@@ -18,11 +18,17 @@ jobs:
     permissions:
       contents: read
     steps:
-      # The repository uses SHA-256 object names, which actions/checkout cannot
-      # fetch by commit id – check out the ref instead.
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref }}
+      # The repository uses SHA-256 object names, which actions/checkout does
+      # not support (actions/checkout#1843), so fetch the ref by hand.
+      - name: Check out
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
+          git -c http.extraheader="AUTHORIZATION: basic $auth" fetch -q --depth 1 origin "$GITHUB_REF"
+          git checkout -q FETCH_HEAD
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
