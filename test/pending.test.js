@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { expectedDepartureMonth, pendingUpdates } from '../scripts/lib/pending.js';
+import { departuresOverdue, expectedDepartureMonth, openDepartureMonths, pendingPosts } from '../scripts/lib/pending.js';
 import { postTarget } from '../scripts/lib/parse.js';
 
 const monthly = 'https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-a-b-c/';
@@ -21,14 +21,22 @@ test('the next departure list is expected once the catalog update is live', () =
   assert.equal(expectedDepartureMonth('2027-01-02'), '2027-01');
 });
 
-test('pendingUpdates lists recent posts without a file and the due departure list', () => {
-  const have = new Set(['catalog 2026-12', 'departures 2027-01']);
-  const has = (kind, month) => have.has(`${kind} ${month}`);
-  assert.deepEqual(pendingUpdates('2026-12-31', [monthly, catalog, feature, old], has), [
+test('the list for the next refresh and the one after it are watched', () => {
+  assert.deepEqual(openDepartureMonths('2026-12-15'), ['2026-12', '2027-01']);
+  assert.deepEqual(openDepartureMonths('2026-12-16'), ['2027-01', '2027-02']);
+});
+
+test('a departure list is overdue a week after it was expected', () => {
+  const none = () => false;
+  assert.equal(departuresOverdue('2026-12-22', none), null);
+  assert.equal(departuresOverdue('2026-12-23', none), '2027-01');
+  assert.equal(departuresOverdue('2026-12-23', () => true), null);
+});
+
+test('pendingPosts lists recent lineup posts without a file', () => {
+  const has = (kind, month) => `${kind} ${month}` === 'catalog 2026-12';
+  assert.deepEqual(pendingPosts('2026-12-31', [monthly, catalog, feature, old], has), [
     { kind: 'monthly', month: '2027-01', url: monthly },
   ]);
-  have.delete('departures 2027-01');
-  assert.deepEqual(pendingUpdates('2026-12-20', [catalog], has), [
-    { kind: 'departures', month: '2027-01', date: '2027-01-19' },
-  ]);
+  assert.deepEqual(pendingPosts('2026-12-20', [monthly, catalog], has), []);
 });

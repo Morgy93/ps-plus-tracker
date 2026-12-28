@@ -24,11 +24,12 @@
     { "title": "Grand Theft Auto V", "platforms": ["PS5", "PS4"] },
     { "title": "The Talos Principle 2", "platforms": ["PS5"] },
     { "title": "Cricket 24", "platforms": ["PS5", "PS4"] },
-    { "title": "Monster Boy and the Cursed Kingdom", "platforms": ["PS5", "PS4"] },
-    { "title": "Hotshot Racing", "platforms": ["PS4"] },
+    { "title": "Monster Boy and the Cursed Kingdom", "platforms": ["PS5", "PS4"], "regional": true },
+    { "title": "Hotshot Racing", "platforms": ["PS4"], "regional": true },
     { "title": "Rock of Ages 3: Make & Break", "platforms": ["PS4"] },
-    { "title": "Earth Defense Force 4.1: The Shadow of New Despair", "platforms": ["PS4"] },
-    { "title": "Rapala Fishing: Pro Series", "platforms": ["PS4"] },
-    { "title": "Yet Another Zombie Defense HD", "platforms": ["PS4"] }
+    { "title": "Earth Defense Force 4.1: The Shadow of New Despair", "platforms": ["PS4"], "regional": true },
+    { "title": "Rapala Fishing: Pro Series", "platforms": ["PS4"], "regional": true },
+    { "title": "Yet Another Zombie Defense HD", "platforms": ["PS4"], "regional": true },
+    { "title": "Thank Goodness You’re Here!", "platforms": [], "regional": true }
   ]
 }

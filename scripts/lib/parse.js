@@ -3,8 +3,7 @@
  *
  * Everything in here works on strings only (no network, no file system), so it
  * can be unit-tested with small fixtures. The output is a *draft*: blog posts
- * are prose, so every draft is meant to be checked against the article before
- * it is committed (see the ps-plus-update skill).
+ * are prose, so it goes through the checks in review.js before it is published.
  */
 
 export const MONTH_NAMES = [
@@ -136,7 +135,7 @@ export function resolveDate(monthName, day, publishedAt) {
   return iso(year, monthIndex, day);
 }
 
-function findDates(sentence, publishedAt) {
+export function findDates(sentence, publishedAt) {
   const found = [];
   const re = new RegExp(`\\b(${MONTH_PATTERN})\\s+(\\d{1,2})\\b`, 'gi');
   let m;
@@ -269,9 +268,10 @@ export function extractGames(contentHtml, publishedAt) {
     }
     if (last && !last.availableFrom) {
       // "<Title> will be available December 22 in the US, the UK and Japan."
-      const marker = `${last.title} will be available`;
-      const at = block.text.indexOf(marker);
-      const dates = at === -1 ? [] : findDates(block.text.slice(at, at + marker.length + 60), publishedAt);
+      const names = [last.title, ...(last.edition ? [`${last.title} \u2013 ${last.edition}`, `${last.title} ${last.edition}`] : [])];
+      const marker = names.map((name) => `${name} will be available`).find((m) => block.text.includes(m));
+      const at = marker ? block.text.indexOf(marker) : -1;
+      const dates = marker ? findDates(block.text.slice(at, at + marker.length + 60), publishedAt) : [];
       if (dates.length) last.availableFrom = dates[0].date;
     }
   }

@@ -12,8 +12,9 @@
     { "title": "Mobile Suit Gundam Battle Operation Code Fairy", "platforms": [] },
     { "title": "Teenage Mutant Ninja Turtles: Shredder’s Revenge", "platforms": [] },
     { "title": "Cris Tales", "platforms": [] },
-    { "title": "Paradise Killer", "platforms": [] },
-    { "title": "Circus Electrique", "platforms": [] },
-    { "title": "Redout 2", "platforms": [] }
+    { "title": "Paradise Killer", "platforms": [], "regional": true },
+    { "title": "Circus Electrique", "platforms": [], "regional": true },
+    { "title": "Redout 2", "platforms": [], "regional": true },
+    { "title": "R-Type Final 3 Evolved", "platforms": [], "regional": true }
   ]
 }

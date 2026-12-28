@@ -118,9 +118,9 @@ function renderMonthly(bundle) {
 function departureRows(list) {
   return `<ul class="rows">${list.games.map((game) => row({
     title: game.title,
-    meta: game.addedOn
+    meta: (game.addedOn
       ? `In the catalog since ${monthShort(monthOf(game.addedOn))} · ${plural(game.months, 'month')}`
-      : 'Added before this tracker’s records begin',
+      : 'Added before this tracker’s records begin') + (game.regional ? ' · some regions only' : ''),
     side: tierBadge(game.tier) + platformBadges(game.platforms),
   })).join('')}</ul>`;
 }
@@ -209,24 +209,26 @@ function renderForecast(bundle) {
 const FILTERS = [
   { id: 'all', label: 'All' },
   { id: 'monthly', label: 'Monthly Games' },
+  { id: 'soon', label: 'Coming soon' },
   { id: 'in', label: 'In the catalog' },
   { id: 'leaving', label: 'Leaving' },
   { id: 'left', label: 'Left' },
 ];
 
 function browseItems(bundle, catalog) {
+  const startLabel = (date) => `From ${day(date, { weekday: false })}`;
   const monthly = bundle.monthly.flatMap((set) => set.games.map((game) => ({
     title: game.title,
     edition: game.edition,
     platforms: game.platforms,
     date: set.availableFrom ?? `${set.month}-01`,
     state: 'monthly',
-    stateLabel: 'Monthly Game',
+    stateLabel: set.availableFrom > today ? startLabel(set.availableFrom) : 'Monthly Game',
     meta: `${monthName(set.month)} lineup`,
   })));
   const catalogGames = catalog.games.map((game) => {
-    const state = !game.leftOn ? 'in' : game.leftOn >= today ? 'leaving' : 'left';
-    const stateLabel = { in: 'In the catalog', leaving: `Leaves ${day(game.leftOn ?? today, { weekday: false })}`, left: `Left ${monthShort(monthOf(game.leftOn ?? today))}` }[state];
+    const state = game.addedOn > today ? 'soon' : !game.leftOn ? 'in' : game.leftOn >= today ? 'leaving' : 'left';
+    const stateLabel = { soon: startLabel(game.addedOn), in: 'In the catalog', leaving: `Leaves ${day(game.leftOn ?? today, { weekday: false })}`, left: `Left ${monthShort(monthOf(game.leftOn ?? today))}` }[state];
     return {
       title: game.title,
       edition: game.edition,
@@ -235,7 +237,7 @@ function browseItems(bundle, catalog) {
       date: game.addedOn,
       state,
       stateLabel,
-      meta: `Added to the catalog ${monthShort(monthOf(game.addedOn))}`,
+      meta: state === 'soon' ? 'Announced for the catalog' : `Added to the catalog ${monthShort(monthOf(game.addedOn))}`,
     };
   });
   return [...monthly, ...catalogGames].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
@@ -243,12 +245,13 @@ function browseItems(bundle, catalog) {
 
 function setupBrowse(items) {
   const state = { filter: 'all', query: '', limit: PAGE_SIZE };
+  const available = FILTERS.filter((f) => f.id === 'all' || items.some((item) => item.state === f.id));
   const filters = document.getElementById('filters');
   const search = document.getElementById('search');
   const target = document.getElementById('browse-content');
 
   function render() {
-    filters.innerHTML = FILTERS.map((f) => `<button type="button" class="chip" data-filter="${f.id}" aria-pressed="${state.filter === f.id}">${f.label}</button>`).join('');
+    filters.innerHTML = available.map((f) => `<button type="button" class="chip" data-filter="${f.id}" aria-pressed="${state.filter === f.id}">${f.label}</button>`).join('');
     const query = state.query.trim().toLowerCase();
     const matches = items.filter((item) => (state.filter === 'all' || item.state === state.filter)
       && (!query || `${item.title} ${item.edition ?? ''}`.toLowerCase().includes(query)));

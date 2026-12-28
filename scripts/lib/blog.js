@@ -1,19 +1,11 @@
 /**
- * Network access to the PlayStation.Blog: post discovery via the WordPress
- * sitemap and article download. No dependencies (built-in fetch, Node >= 20).
+ * Finds the lineup posts of the PlayStation.Blog via its WordPress sitemap.
  */
 
+import { fetchText } from './http.js';
 import { postType } from './parse.js';
 
 const BLOG_ORIGIN = 'https://blog.playstation.com';
-const USER_AGENT =
-  'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36';
-
-export async function fetchText(url) {
-  const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT, Accept: '*/*' } });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-  return res.text();
-}
 
 function locs(xml) {
   return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
@@ -34,5 +26,6 @@ export async function discoverPosts(years) {
       if (postType(m[2].replace(/-/g, ' '))) posts.add(url);
     }
   }
+  if (!posts.size) throw new Error('No lineup posts found in the PlayStation.Blog sitemap');
   return [...posts].sort().reverse();
 }

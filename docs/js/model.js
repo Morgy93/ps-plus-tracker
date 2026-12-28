@@ -53,12 +53,17 @@ export function addMonths(month, count) {
   return `${Math.floor(index / 12)}-${String((index % 12) + 1).padStart(2, '0')}`;
 }
 
-/** The Game Catalog is refreshed on the third Tuesday of a month. */
-export function thirdTuesday(month) {
+function nthTuesday(month, n) {
   const first = toUtc(`${month}-01`);
   const offset = (2 - new Date(first).getUTCDay() + 7) % 7;
-  return fromUtc(first + (offset + 14) * DAY_MS);
+  return fromUtc(first + (offset + (n - 1) * 7) * DAY_MS);
 }
+
+/** Monthly Games change on the first Tuesday of a month. */
+export const firstTuesday = (month) => nthTuesday(month, 1);
+
+/** The Game Catalog is refreshed on the third Tuesday of a month. */
+export const thirdTuesday = (month) => nthTuesday(month, 3);
 
 /* ---------- Titles ---------- */
 
@@ -155,6 +160,7 @@ export function catalogView(bundle) {
         const added = open.at(-1) ?? null;
         return {
           title: leaving.title,
+          regional: Boolean(leaving.regional),
           platforms: leaving.platforms?.length ? leaving.platforms : added?.platforms ?? [],
           tier: added?.tier ?? null,
           addedOn: added?.addedOn ?? null,
@@ -246,7 +252,9 @@ export function forecast(bundle, today) {
     })
     .filter((c) => c.months >= 1 && c.likelihood >= MIN_LIKELIHOOD)
     .sort((a, b) => b.likelihood - a.likelihood || a.title.localeCompare(b.title))
-    .slice(0, MAX_CANDIDATES);
+    // Never cut through a group of equally likely games: which of them made the
+    // list would depend on the alphabet alone.
+    .filter((c, i, all) => i < MAX_CANDIDATES || c.likelihood === all[MAX_CANDIDATES - 1].likelihood);
 
   const sizes = departures.map((d) => d.games.length).sort((a, b) => a - b);
   const tenures = [...stats.entries()]

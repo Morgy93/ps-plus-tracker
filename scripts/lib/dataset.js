@@ -5,8 +5,8 @@
  *   data/catalog/YYYY-MM.json     Game Catalog additions (Extra / Premium)
  *   data/departures/YYYY-MM.json  Games leaving the Game Catalog
  *
- * These files are the source of truth and are edited by hand or by the
- * ps-plus-update skill. `bundle()` merges them into the single file the
+ * These files are the source of truth, written by scripts/update.js and
+ * corrected by hand where needed. `bundle()` merges them into the single file the
  * website loads.
  */
 
@@ -41,6 +41,7 @@ function checkSource(source, where, errors) {
   if (!source.title) errors.push(`${where}: source.title missing`);
   if (!/^https:\/\//.test(source.url || '')) errors.push(`${where}: source.url must be an https URL`);
   if (!isDate(source.publishedAt)) errors.push(`${where}: source.publishedAt must be YYYY-MM-DD`);
+  if (source.updatedAt !== undefined && !isDate(source.updatedAt)) errors.push(`${where}: source.updatedAt must be YYYY-MM-DD`);
 }
 
 function checkGames(games, where, errors, { tier = false, edition = true } = {}) {
@@ -57,6 +58,7 @@ function checkGames(games, where, errors, { tier = false, edition = true } = {})
     else for (const p of game.platforms) if (!VALID_PLATFORMS.has(p)) errors.push(`${label}: unknown platform "${p}"`);
     if (edition && game.edition !== null && typeof game.edition !== 'string') errors.push(`${label}: edition must be a string or null`);
     if (tier && !VALID_TIERS.has(game.tier)) errors.push(`${label}: tier must be "extra" or "premium"`);
+    if (game.regional !== undefined && game.regional !== true) errors.push(`${label}: regional must be true or left out`);
     for (const field of ['availableFrom', 'availableUntil']) {
       if (game[field] !== undefined && !isDate(game[field])) errors.push(`${label}: ${field} must be YYYY-MM-DD`);
     }
@@ -100,7 +102,7 @@ export function bundle(data) {
   const published = [
     ...data.monthly.map((e) => e.record.source?.publishedAt),
     ...data.catalog.map((e) => e.record.source?.publishedAt),
-    ...data.departures.flatMap((e) => (e.record.sources || []).map((s) => s.publishedAt)),
+    ...data.departures.flatMap((e) => (e.record.sources || []).map((s) => s.updatedAt ?? s.publishedAt)),
   ].filter(Boolean).sort();
   return {
     updatedAt: published.at(-1) ?? null,

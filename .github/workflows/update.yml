@@ -1,0 +1,91 @@
+name: Update data
+
+# Records new lineup posts and departure lists twice a day and publishes them
+# straight away. Anything the scripts are not sure about is not published but
+# raised as an issue labelled data-update.
+
+on:
+  schedule:
+    # Lineup posts go live around 16:30 UTC; scheduled runs often start hours
+    # late, so a second run catches up in the morning.
+    - cron: '17 17 * * *'
+    - cron: '43 5 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Only show what would change
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+    steps:
+      # The repository uses SHA-256 object names, which actions/checkout does
+      # not support (actions/checkout#1843), so fetch the ref by hand.
+      - name: Check out
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          git -c http.extraheader="AUTHORIZATION: basic $auth" fetch -q --depth 1 origin "$GITHUB_REF"
+          git checkout -q FETCH_HEAD
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Look for new data
+        id: update
+        run: node scripts/update.js $DRY_RUN --report "$RUNNER_TEMP/report.json"
+
+      - name: Build and test
+        run: |
+          npm run build
+          npm test
+
+      - name: Publish
+        id: publish
+        if: github.ref_name == github.event.repository.default_branch && !inputs.dry_run
+        run: |
+          message=$(jq -r '.message // empty' "$RUNNER_TEMP/report.json")
+          git add data docs/data/tracker.json
+          if [ -z "$message" ] || git diff --cached --quiet; then
+            echo "No new data."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "$message"
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          git -c http.extraheader="AUTHORIZATION: basic $auth" push -q origin "HEAD:$GITHUB_REF"
+          echo "published=true" >> "$GITHUB_OUTPUT"
+
+      # A push made with the workflow token does not start a Pages build.
+      - name: Rebuild the site
+        if: steps.publish.outputs.published == 'true'
+        run: gh api -X POST "repos/$GH_REPO/pages/builds"
+
+      - name: Raise what needs a look
+        if: ${{ !cancelled() && steps.update.outcome == 'success' && !inputs.dry_run }}
+        run: node scripts/issues.js "$RUNNER_TEMP/report.json"
+
+      # Fail last, so that one unreachable source does not hold up the other.
+      - name: Report unreachable sources
+        if: ${{ !cancelled() && steps.update.outcome == 'success' }}
+        run: |
+          jq -r '.failures[] | "::error::\(.)"' "$RUNNER_TEMP/report.json"
+          jq -e '.failures == []' "$RUNNER_TEMP/report.json" > /dev/null

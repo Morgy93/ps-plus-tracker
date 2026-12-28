@@ -20,7 +20,7 @@
     { "title": "Mortal Shell", "platforms": ["PS4"] },
     { "title": "Mortal Shell: Enhanced Edition", "platforms": ["PS5"] },
     { "title": "Control: Ultimate Edition", "platforms": ["PS5"] },
-    { "title": "The Dark Pictures Anthology: Man of Medan", "platforms": ["PS4"] },
+    { "title": "The Dark Pictures Anthology: Man of Medan", "platforms": ["PS4"], "regional": true },
     { "title": "The Dark Pictures Anthology: Little Hope", "platforms": ["PS5", "PS4"] }
   ]
 }

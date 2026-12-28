@@ -13,35 +13,28 @@
  * are never touched without --force: they may contain manual corrections.
  */
 
-import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { discoverPosts, fetchText } from './lib/blog.js';
+import { addMonths } from '../docs/js/model.js';
+import { discoverPosts } from './lib/blog.js';
+import { fetchText } from './lib/http.js';
+import { cacheArticle, fillPreviousDeadline, readRecord, writeRecord } from './lib/lineups.js';
 import { parsePost, postTarget } from './lib/parse.js';
+import { reviewLineup } from './lib/review.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
-const flag = (name) => args.includes(name);
 const option = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
 
-const force = flag('--force');
+const force = args.includes('--force');
 const thisYear = new Date().getUTCFullYear();
 const since = Number(option('--since')) || thisYear - 1;
 const years = Array.from({ length: thisYear - since + 1 }, (_, i) => since + i);
 
-function fileFor(type, month) {
-  return path.join(root, 'data', type, `${month}.json`);
-}
-
-function previousMonth(month) {
-  const [year, m] = month.split('-').map(Number);
-  return m === 1 ? `${year - 1}-12` : `${year}-${String(m - 1).padStart(2, '0')}`;
-}
-
 /** Type and month can be read off the URL, so known months need no download. */
 function alreadyCovered(url) {
   const target = postTarget(url);
-  return Boolean(target) && fs.existsSync(fileFor(target.type, target.month));
+  return Boolean(target && readRecord(root, target.type, target.month));
 }
 
 const urls = option('--url') ? [option('--url')] : await discoverPosts(years);
@@ -51,50 +44,38 @@ console.log(`${urls.length} lineup post(s) found, ${todo.length} to fetch.`);
 let written = 0;
 // Oldest first, so a post can complete the month before it.
 for (const url of [...todo].reverse()) {
-  let result;
+  let post;
   try {
-    result = parsePost(await fetchText(url), url);
+    post = parsePost(await fetchText(url), url);
   } catch (error) {
     console.log(`! ${url}\n    ${error.message}`);
+    process.exitCode = 1;
     continue;
   }
-  const { type, record, lastChance, text, warnings } = result;
+  const { type, record, lastChance, text, warnings } = post;
   if (!record) {
     console.log(`- skipped ${url}\n    ${warnings.join('; ')}`);
     continue;
   }
+  cacheArticle(root, type, record, text);
 
-  const cacheFile = path.join(root, '.cache', 'posts', `${type}-${record.month}.txt`);
-  fs.mkdirSync(path.dirname(cacheFile), { recursive: true });
-  fs.writeFileSync(cacheFile, `${record.source.title}\n${url}\n\n${text}\n`);
-
-  const file = fileFor(type, record.month);
-  const relative = path.relative(root, file);
-  if (fs.existsSync(file) && !force) {
-    console.log(`= kept ${relative} (exists; use --force to overwrite)`);
+  const name = `data/${type}/${record.month}.json`;
+  if (readRecord(root, type, record.month) && !force) {
+    console.log(`= kept ${name} (exists; use --force to overwrite)`);
     continue;
   }
   if (!record.games.length) {
-    console.log(`! ${relative} not written: no games found in ${url}`);
+    console.log(`! ${name} not written: no games found in ${url}`);
     continue;
   }
-  fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, `${JSON.stringify(record, null, 2)}\n`);
+  writeRecord(root, type, record);
   written += 1;
 
-  console.log(`+ ${relative}: ${record.games.length} games, from ${record.availableFrom ?? '?'}${type === 'monthly' ? ` until ${record.availableUntil ?? '?'}` : ''}`);
-  for (const warning of warnings) console.log(`    check: ${warning}`);
-  // A Monthly Games post also states the claim deadline of the previous set.
-  if (lastChance?.deadline) {
-    const previous = fileFor('monthly', previousMonth(record.month));
-    if (fs.existsSync(previous)) {
-      const prev = JSON.parse(fs.readFileSync(previous, 'utf8'));
-      if (prev.availableUntil === null) {
-        prev.availableUntil = lastChance.deadline;
-        fs.writeFileSync(previous, `${JSON.stringify(prev, null, 2)}\n`);
-        console.log(`    filled claim deadline of ${prev.month}: ${lastChance.deadline}`);
-      }
-    }
+  console.log(`+ ${name}: ${record.games.length} games, from ${record.availableFrom ?? '?'}${type === 'monthly' ? ` until ${record.availableUntil ?? '?'}` : ''}`);
+  for (const finding of reviewLineup(post, readRecord(root, type, addMonths(record.month, -1)))) console.log(`    check: ${finding}`);
+  if (type === 'monthly') {
+    const filled = fillPreviousDeadline(root, record.month, lastChance);
+    if (filled) console.log(`    filled claim deadline of ${filled}: ${lastChance.deadline}`);
   }
   await new Promise((resolve) => setTimeout(resolve, 300));
 }

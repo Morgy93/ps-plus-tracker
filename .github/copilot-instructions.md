@@ -6,7 +6,8 @@ See `README.md` for the layout and the data format.
 
 ## Data updates
 
-Issues labelled `data-update` ask you to record new lineups or departures.
+`.github/workflows/update.yml` records regular updates on its own. Issues
+labelled `data-update` name what it could not decide; resolve exactly that.
 Follow `.opencode/skill/ps-plus-update/SKILL.md` exactly, with these differences:
 
 - `npm run fetch` has already run in the setup steps: drafts for new lineup

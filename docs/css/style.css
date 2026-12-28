@@ -127,6 +127,7 @@ h3 { font-size: 1.05rem; font-weight: 650; }
 .badge.state.leaving { background: rgba(255, 176, 32, 0.16); color: var(--amber); }
 .badge.state.left { background: rgba(255, 107, 107, 0.13); color: #ff9d9d; }
 .badge.state.in { background: rgba(61, 220, 151, 0.13); color: var(--green); }
+.badge.state.soon,
 .badge.state.monthly { background: rgba(59, 155, 255, 0.16); color: #8cc4ff; }
 
 /* Lists (leaving, forecast, browse) */

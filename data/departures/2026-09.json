@@ -25,6 +25,9 @@
     { "title": "Toy Story 3", "platforms": [] },
     { "title": "Shadowrun Returns", "platforms": ["PS5", "PS4"] },
     { "title": "Shadowrun: Hong Kong - Extended Edition", "platforms": ["PS5", "PS4"] },
-    { "title": "Shadowrun: Dragonfall - Director's Cut", "platforms": ["PS5", "PS4"] }
+    { "title": "Shadowrun: Dragonfall - Director's Cut", "platforms": ["PS5", "PS4"] },
+    { "title": "Romance of the Three Kingdoms XIII", "platforms": [] },
+    { "title": "Toukiden 2", "platforms": [] },
+    { "title": "Bubsy: The Woolies Strike Back", "platforms": [] }
   ]
 }

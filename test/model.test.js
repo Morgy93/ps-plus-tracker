@@ -60,7 +60,7 @@ test('catalogView links departures to additions, including returning games', () 
   };
   const { games, departures } = catalogView(bundle);
   assert.deepEqual(games.map((g) => g.leftOn), ['2026-01-20', null, null]);
-  assert.deepEqual(departures[0].games[0], { title: 'COME BACK', platforms: ['PS5'], tier: 'extra', addedOn: '2025-01-21', months: 12 });
+  assert.deepEqual(departures[0].games[0], { title: 'COME BACK', regional: false, platforms: ['PS5'], tier: 'extra', addedOn: '2025-01-21', months: 12 });
   assert.equal(departures[0].games[1].addedOn, null);
 });
 

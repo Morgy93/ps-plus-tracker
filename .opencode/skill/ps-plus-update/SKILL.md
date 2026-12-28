@@ -1,13 +1,16 @@
 ---
 name: ps-plus-update
-description: Monthly data update for the PS Plus Tracker. Records new Monthly Games and Game Catalog lineups from the PlayStation.Blog and the games announced to leave the catalog, then rebuilds the site data. Run with /ps-plus-update, typically twice a month (after the Monthly Games post and after the Game Catalog post).
+description: Data update for the PS Plus Tracker where the automatic update needs help. Records lineups and departures it held back, checks them against their source and rebuilds the site data. Run with /ps-plus-update, typically when an issue labelled data-update is open.
 ---
 
 # PS Plus Tracker – data update
 
-The site is generated from small JSON files under `data/`. Your job is to add
-what is new, check every value against its source, and rebuild. Blog posts are
-prose, so the fetch script only produces drafts – you are the reviewer who makes
+The site is generated from small JSON files under `data/`.
+`.github/workflows/update.yml` runs `npm run update` twice a day and records
+whatever is unambiguous; the rest ends up in issues labelled `data-update`.
+Start with those (`gh issue list --label data-update`). Your job is to add what
+is missing, check every value against its source, and rebuild. Blog posts are
+prose, so `npm run fetch` only produces drafts – you are the reviewer who makes
 them correct. Never write a value you did not see in a source.
 
 Rhythm of the sources (US PlayStation.Blog, usually published around 16:30 UTC):
@@ -91,6 +94,7 @@ Write `data/departures/YYYY-MM.json` (the month the games leave):
 - Spell titles like the matching entry in `data/catalog/` so the site can link
   the departure to the addition (`grep -ri "<part of title>" data/catalog`).
   Games added before 2024 have no entry; that is fine.
+- A game reported for some regions only gets `"regional": true`.
 - If no list has been published yet, do not create a file.
 
 ## 4. Build and test
