@@ -11,14 +11,55 @@
       "title": "Diese Spiele verlassen PlayStation Plus Extra im Januar 2027",
       "url": "https://www.gamepro.de/artikel/ps-plus-abgaenge-januar-2027,3465192.html",
       "publishedAt": "2026-12-16"
+    },
+    {
+      "title": "Games Leaving PlayStation Plus in January 2027 Confirmed",
+      "url": "https://www.playstationlifestyle.net/2026/12/14/games-leaving-ps-plus-extra-premium-january-2027",
+      "publishedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
     }
   ],
   "games": [
-    { "title": "Resident Evil Village", "platforms": ["PS5", "PS4"] },
-    { "title": "Like a Dragon: Infinite Wealth", "platforms": ["PS5", "PS4"] },
-    { "title": "Tin Hearts", "platforms": ["PS5", "PS4"] },
-    { "title": "No More Heroes 3", "platforms": ["PS5", "PS4"] },
-    { "title": "Tails Noir", "platforms": ["PS5", "PS4"] },
-    { "title": "Omega Quintet", "platforms": ["PS4"] }
+    {
+      "title": "Resident Evil Village",
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Like a Dragon: Infinite Wealth",
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Tin Hearts",
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "No More Heroes 3",
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Tails Noir",
+      "platforms": [
+        "PS5",
+        "PS4"
+      ]
+    },
+    {
+      "title": "Omega Quintet",
+      "platforms": [
+        "PS4"
+      ]
+    }
   ]
 }
